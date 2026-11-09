@@ -512,7 +512,8 @@
 
     var winter = Math.max(1 - S / 0.85, smooth(3.3, 3.9, S));
     var snowBranches = Math.max(1 - S / 0.75, smooth(3.45, 3.95, S));
-    if (NOCANVAS) return;
+    // No viewport yet (hidden frame or pane): drawImage throws on zero-sized canvases.
+    if (NOCANVAS || !vw || !H) return;
 
     releaseDue(t);
     renderSky(pal);
@@ -749,7 +750,7 @@
     clearTimeout(rt);
     rt = setTimeout(function () {
       var w = window.innerWidth, h = window.innerHeight;
-      if (w !== lastW || Math.abs(h - lastH) > 160) { rebuild(); setupStage(); }
+      if (w !== lastW || Math.abs(h - lastH) > 160 || !lastW || !lastH) { rebuild(); setupStage(); }
       else { measure(); if (ground) { var ng = document.createElement('canvas'); ng.width = canvas.width; ng.height = canvas.height; var c2 = ng.getContext('2d'); c2.drawImage(ground, 0, 0); ground = ng; gctx = c2; } }
       ScrollTrigger.refresh();
     }, 220);
