@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Yahya Hashme</title>
 <meta name="description" content="Yahya Hashme studies Software Engineering at the University of Waterloo. He likes hard problems, and likes solving them properly.">
-<script>/* ?tone=0 forces dark, ?tone=1 forces light (for previews). Otherwise the page follows the system. */(function(){var m=/[?&]tone=([0-9.]+)/.exec(location.search);if(m)document.documentElement.setAttribute("data-theme",+m[1]>=.5?"light":"dark")})()</script>
+<script>/* Dark or light: a saved choice wins, otherwise the page follows the system. ?tone=0 or ?tone=1 forces one for previews. */(function(){var t=null,m=/[?&]tone=([0-9.]+)/.exec(location.search);if(m)t=+m[1]>=.5?"light":"dark";else{try{t=localStorage.getItem("theme")}catch(e){}}if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)})()</script>
 <meta property="og:title" content="Yahya Hashme">
 <meta property="og:description" content="I study Software Engineering at Waterloo. I like hard problems, and I like solving them properly.">
 <meta property="og:type" content="website">
@@ -106,6 +106,12 @@ a:hover{text-decoration-color:currentColor}
 a:focus-visible{outline:2px solid var(--chinar);outline-offset:3px;border-radius:2px;text-decoration-color:transparent}
 .skip:focus-visible{outline-color:var(--hi);outline-offset:2px}
 
+/* The dark and light switch, top right of the column */
+.mode{position:absolute;right:0;top:clamp(1.25rem,4vh,2.25rem);padding:.45rem 0;border:0;background:none;cursor:pointer;
+  font:inherit;font-size:var(--fs-sm);color:var(--lo);text-shadow:inherit;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.3em;text-decoration-color:var(--chinar)}
+.mode:hover{color:var(--hi)}
+.mode:focus-visible{outline:2px solid var(--chinar);outline-offset:3px;border-radius:2px}
+
 p{margin:0}
 p,li{text-wrap:pretty}
 
@@ -149,7 +155,6 @@ h3{margin:0;font:400 var(--fs-h3)/1.35 "Page Mono",monospace;letter-spacing:-.01
 .tl .gap{display:none}
 /* Contact: the address, then three plainly underlined links */
 .reach{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.2rem 1.9rem;align-items:baseline}
-.reach li:first-child{flex-basis:100%;font-size:var(--fs-lead);font-weight:400}
 .reach a{display:inline-block;padding:.35rem 0;min-width:1.5rem;color:var(--hi);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.3em;text-decoration-color:var(--chinar)}
 .reach a:hover{color:var(--chinar)}
 
@@ -195,6 +200,7 @@ footer{margin-top:clamp(4.5rem,12vh,7.5rem);padding:1.4rem 0 clamp(3rem,8vh,5rem
 <a class="skip" href="#main">Skip to content</a>
 
 <div class="page">
+  <button class="mode" id="mode" type="button" hidden>Light mode</button>
   <header class="top">
     <h1>Hi, I&rsquo;m Yahya.</h1>
     <p class="lead">I study Software Engineering at Waterloo. I like hard problems, and I like solving them properly.</p>
@@ -210,8 +216,8 @@ footer{margin-top:clamp(4.5rem,12vh,7.5rem);padding:1.4rem 0 clamp(3rem,8vh,5rem
       </div>
       <ul class="now">
         <li>Finishing my first term at Waterloo.</li>
-        <li>Building <a href="https://thekashmirtimeline.com">The Kashmir Timeline</a>, a walkable 3D museum of Kashmir&rsquo;s history.</li>
-        <li>Started training calisthenics and injured my shoulders. Now figuring out how to get back, and sharing the story on <a href="https://kashmiristhenics.com">Kashmiristhenics</a>.</li>
+        <li>Building <a href="https://thekashmirtimeline.com" target="_blank" rel="noopener">The Kashmir Timeline</a>, a walkable 3D museum of Kashmir&rsquo;s history.</li>
+        <li>Started training calisthenics and injured my shoulders at the start of 2026. Now figuring out how to get back, and I&rsquo;ll share the story on <a href="https://kashmiristhenics.com" target="_blank" rel="noopener">kashmiristhenics</a>.</li>
         <li>Did my first hackathon recently and really enjoyed it. I&rsquo;ll be doing a lot more in the coming months.</li>
       </ul>
     </section>
@@ -221,7 +227,7 @@ footer{margin-top:clamp(4.5rem,12vh,7.5rem);padding:1.4rem 0 clamp(3rem,8vh,5rem
       <div>
         <article class="work">
           <header>
-            <h3><a href="https://relay-sv.vercel.app">Relay</a></h3>
+            <h3><a href="https://relay-sv.vercel.app" target="_blank" rel="noopener">Relay</a></h3>
             <p class="meta">November 2026, team of four</p>
           </header>
           <p>Neighbourhood shops in El&nbsp;Salvador still pay their distributors mostly in cash, and short-term credit is hard for them to get. I grew up somewhere money still mostly moves in cash, so the problem felt familiar. Relay lets a shop pay in digital dollars on Stellar, or take 7-day credit from a pool of lenders, with a limit that grows every time it repays on time. I wrote the Rust smart contract that handles the lending and the app around it: payments, sign-in, fraud checks and deployment.</p>
@@ -229,7 +235,7 @@ footer{margin-top:clamp(4.5rem,12vh,7.5rem);padding:1.4rem 0 clamp(3rem,8vh,5rem
         </article>
         <article class="work">
           <header>
-            <h3><a href="https://github.com/jackwwinstanley/fortres">Fortres</a></h3>
+            <h3><a href="https://github.com/jackwwinstanley/fortres" target="_blank" rel="noopener">Fortres</a></h3>
             <p class="meta">November 2026, with a teammate, for an IBM challenge</p>
           </header>
           <p>Security teams cannot patch every vulnerability in the public CVE record, and only a few are ever used in real attacks. Fortres ranked 72,670 newly published CVEs by how likely that was, using only what was known at the time.</p>
@@ -256,9 +262,9 @@ footer{margin-top:clamp(4.5rem,12vh,7.5rem);padding:1.4rem 0 clamp(3rem,8vh,5rem
       <div class="label"><h2 id="h-contact">Contact</h2></div>
       <ul class="reach">
         <li><a href="mailto:hello@yahyahashme.com">hello@yahyahashme.com</a></li>
-        <li><a href="https://github.com/yahyahashme">GitHub</a></li>
-        <li><a href="https://linkedin.com/in/yahyahashme">LinkedIn</a></li>
-        <li><a href="https://x.com/yahyahashme">X</a></li>
+        <li><a href="https://github.com/yahyahashme" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://linkedin.com/in/yahyahashme" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://x.com/yahyahashme" target="_blank" rel="noopener">X</a></li>
       </ul>
     </section>
   </main>
@@ -277,6 +283,16 @@ footer{margin-top:clamp(4.5rem,12vh,7.5rem);padding:1.4rem 0 clamp(3rem,8vh,5rem
    Examples:  { city: 'Kashmir',  timeZone: 'Asia/Kolkata' }
               { city: 'San Francisco', timeZone: 'America/Los_Angeles' }
    ====================================================================== */
+/* Dark and light switch. Shows the mode you would switch to, and remembers the choice. */
+(function () {
+  var b = document.getElementById('mode'), root = document.documentElement;
+  if (!b) return;
+  function current() { var t = root.getAttribute('data-theme'); if (t) return t; return window.matchMedia && matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark'; }
+  function label() { b.textContent = current() === 'light' ? 'Dark mode' : 'Light mode'; }
+  b.addEventListener('click', function () { var next = current() === 'light' ? 'dark' : 'light'; root.setAttribute('data-theme', next); try { localStorage.setItem('theme', next); } catch (e) {} label(); });
+  label(); b.hidden = false;
+})();
+
 var HERE = { city: 'Waterloo', timeZone: 'America/Toronto' };
 
 (function () {
