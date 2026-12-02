@@ -1,530 +1,314 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Yahya Hashme</title>
-<meta name="description" content="Yahya Hashme — Software Engineering student at the University of Waterloo, from Kashmir. I build useful things for the people around me." />
-<meta property="og:title" content="Yahya Hashme" />
-<meta property="og:description" content="Software Engineering student at Waterloo, from Kashmir. I build useful things for the people around me." />
-<meta property="og:type" content="website" />
-<meta property="og:url" content="https://yahyahashme.com" />
-<meta name="theme-color" content="#0b121b" />
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='-90 -120 180 180'><rect x='-90' y='-120' width='180' height='180' rx='40' fill='%231f5fd0'/><g transform='translate(0 8) scale(.92)'><path fill='%23ffffff' d='M-7.0 3.5 L-12.9 5.0 L-26.2 7.9 L-31.2 11.9 L-32.3 8.9 L-52.0 10.0 L-57.1 10.1 L-55.0 7.6 L-46.7 -0.8 L-47.0 -4.2 L-44.0 -2.9 L-37.9 -6.7 Q-32.2 -7.4 -39.9 -12.7 L-45.8 -18.7 L-52.8 -19.5 L-50.3 -23.9 L-55.8 -31.0 L-62.3 -32.6 L-59.7 -37.0 L-66.5 -48.8 L-69.3 -54.2 L-63.8 -53.6 L-51.6 -52.1 L-48.0 -55.8 L-45.3 -50.8 L-37.7 -48.7 L-34.1 -52.3 L-32.0 -46.6 L-25.4 -43.8 Q-18.8 -38.6 -19.0 -48.4 L-17.1 -58.4 L-20.9 -64.8 L-15.2 -65.5 L-12.1 -74.8 L-14.9 -81.2 L-9.1 -81.9 L-3.1 -94.1 L-0.0 -100.0 L3.1 -94.1 L9.1 -81.9 L14.9 -81.2 L12.1 -74.8 L15.2 -65.5 L20.9 -64.8 L17.1 -58.4 L19.0 -48.4 Q18.8 -38.6 25.4 -43.8 L32.0 -46.6 L34.1 -52.3 L37.7 -48.7 L45.3 -50.8 L48.0 -55.8 L51.6 -52.1 L63.8 -53.6 L69.3 -54.2 L66.5 -48.8 L59.7 -37.0 L62.3 -32.6 L55.8 -31.0 L50.3 -23.9 L52.8 -19.5 L45.8 -18.7 L39.9 -12.7 Q32.2 -7.4 37.9 -6.7 L44.0 -2.9 L47.0 -4.2 L46.7 -0.8 L55.0 7.6 L57.1 10.1 L52.0 10.0 L32.3 8.9 L31.2 11.9 L26.2 7.9 L12.9 5.0 L7.0 3.5 Q0.0 0.0 -7.0 3.5 Z'/><path fill='none' stroke='%23ffffff' stroke-width='7' stroke-linecap='round' d='M0 2 Q0.8 20 5 40'/></g></svg>" />
-<link rel="preload" href="assets/fonts/sorts-mill-goudy-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
-<link rel="preload" href="assets/fonts/newsreader-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
-<script>
-  // Marks that scripts run, so the frost intro can start from a frosted state without a flash.
-  // If the main script never arrives, fall back to the calm static page.
-  document.documentElement.classList.add('js');
-  setTimeout(function () {
-    var h = document.documentElement;
-    if (!h.classList.contains('is-live')) h.classList.add('is-static');
-  }, 3000);
-</script>
+<meta name="description" content="Yahya Hashme studies Software Engineering at the University of Waterloo. He likes hard problems, and likes solving them properly.">
+<script>/* ?tone=0 forces dark, ?tone=1 forces light (for previews). Otherwise the page follows the system. */(function(){var m=/[?&]tone=([0-9.]+)/.exec(location.search);if(m)document.documentElement.setAttribute("data-theme",+m[1]>=.5?"light":"dark")})()</script>
+<meta property="og:title" content="Yahya Hashme">
+<meta property="og:description" content="I study Software Engineering at Waterloo. I like hard problems, and I like solving them properly.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://yahyahashme.com">
+<link rel="canonical" href="https://yahyahashme.com">
+<meta name="theme-color" content="#050505" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#e5e4e1" media="(prefers-color-scheme: light)">
+<meta name="color-scheme" content="dark light">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3ClinearGradient id='l' gradientUnits='userSpaceOnUse' x1='47' y1='15' x2='24' y2='41'%3E%3Cstop offset='0' stop-color='%23fff6ec' stop-opacity='0'/%3E%3Cstop offset='.03' stop-color='%23fff6ec' stop-opacity='.38'/%3E%3Cstop offset='1' stop-color='%23fff6ec' stop-opacity='0'/%3E%3C/linearGradient%3E%3Crect width='64' height='64' rx='15' fill='%23050505'/%3E%3Crect width='64' height='64' rx='15' fill='url(%23l)'/%3E%3Ccircle cx='21' cy='44' r='7' fill='%23E9612F'/%3E%3C/svg%3E">
 <style>
-  /* ---------- Type ---------- */
-  @font-face { font-family: "Sorts Mill Goudy"; font-style: normal; font-weight: 400; font-display: swap;
-    src: url("assets/fonts/sorts-mill-goudy-latin-400-normal.woff2") format("woff2");
-    unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
-  @font-face { font-family: "Sorts Mill Goudy"; font-style: italic; font-weight: 400; font-display: swap;
-    src: url("assets/fonts/sorts-mill-goudy-latin-400-italic.woff2") format("woff2");
-    unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
-  @font-face { font-family: "Newsreader"; font-style: normal; font-weight: 400; font-display: swap;
-    src: url("assets/fonts/newsreader-latin-400-normal.woff2") format("woff2");
-    unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
-  @font-face { font-family: "Newsreader"; font-style: italic; font-weight: 400; font-display: swap;
-    src: url("assets/fonts/newsreader-latin-400-italic.woff2") format("woff2");
-    unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
-  @font-face { font-family: "Newsreader"; font-style: normal; font-weight: 500; font-display: swap;
-    src: url("assets/fonts/newsreader-latin-500-normal.woff2") format("woff2");
-    unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
-  /* Metric-matched fallbacks so the swap to the web fonts does not move anything. */
-  @font-face { font-family: "Sorts Mill Goudy Fallback"; font-style: normal; src: local("Times New Roman"), local("TimesNewRomanPSMT"), local("Liberation Serif"), local("Tinos");
-    size-adjust: 105.8%; ascent-override: 90.74%; descent-override: 45.18%; line-gap-override: 0%; }
-  @font-face { font-family: "Sorts Mill Goudy Fallback"; font-style: italic; src: local("Times New Roman Italic"), local("TimesNewRomanPS-ItalicMT"), local("Liberation Serif Italic"), local("Tinos Italic");
-    size-adjust: 101.5%; ascent-override: 94.58%; descent-override: 47.09%; line-gap-override: 0%; }
-  @font-face { font-family: "Newsreader Fallback"; src: local("Times New Roman"), local("TimesNewRomanPSMT"), local("Liberation Serif"), local("Tinos");
-    size-adjust: 104.6%; ascent-override: 70.3%; descent-override: 25.3%; line-gap-override: 0%; }
+/* ----------------------------------------------------------------------
+   One sheet of black satin (or, in light mode, white), a few folds of light
+   in it. Everything else is still.
+   ---------------------------------------------------------------------- */
+:root{
+  --ink:#070707;                     /* the sheet itself */
+  --hi:#FFFFFF;                      /* greeting, lead, headings */
+  --text:#F2EEE8;                    /* body */
+  --lo:#D0CAC2;                      /* dates, notes, footer */
+  --chinar:#FF8350;                  /* links and one small dot, nothing else */
+  --chinar-soft:rgba(238,108,58,.45);
+  --line:rgba(255,243,228,.16);
+  --rock:url("assets/rock-dark.webp");
+  --veil:rgba(0,0,0,.7);--cut:0 1px 2px rgba(0,0,0,1);
+  --fold:#272727;                    /* the brightest a fold of the sheet gets */
+  --edge:rgba(255,255,255,.3);       /* the thin line of light on a fold's edge */
+  --grain:.09;
 
-  :root {
-    --display: "Sorts Mill Goudy", "Sorts Mill Goudy Fallback", "Times New Roman", serif;
-    --text: "Newsreader", "Newsreader Fallback", "Times New Roman", serif;
-    /* Card (fruit) colours stay constant through the year. */
-    --card-bg: #f8f1e5;
-    --card-ink: #2a2019;
-    --card-muted: #78685a;
-    --card-accent: #9a4b3a;
-    /* Live mode overwrites these on :root every frame. Static mode sets them per season below. */
-    --bg0: #0b121b; --bg1: #141d28; --ink: #e4ebf3; --muted: #93a1b4; --accent: #b9cfea; --rule: rgba(228,235,243,.16); --bark: #130e0b;
-  }
+  --measure:37rem;
+  --pad:clamp(1.5rem,6.4vw,3rem);
+  --label:14.5rem;
+  --lh:1.65;
+  --indent:1.75rem;                  /* marks sit at the column edge, text starts here */
+  --gut:3rem;
 
-  * { box-sizing: border-box; }
-  html { -webkit-text-size-adjust: 100%; overflow-x: clip; background: #0b121b; }
-  html:not(.is-live) { scroll-behavior: smooth; }
-  body {
-    margin: 0; background: #0b121b; color: var(--ink);
-    font-family: var(--text); font-size: 1.125rem; line-height: 1.6;
-    -webkit-font-smoothing: antialiased; overflow-x: clip;
-  }
-  ::selection { background: rgba(233,165,76,.35); }
-  a { color: inherit; }
-  p { margin: 0; }
-  .sr-only { position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+  --fs-name:clamp(1.5rem,1.25rem + 1.1vw,2rem);
+  --fs-lead:clamp(1.1875rem,1.1rem + .45vw,1.4375rem);
+  --fs-body:clamp(1rem,.97rem + .15vw,1.0625rem);
+  --fs-h3:clamp(1.125rem,1.08rem + .2vw,1.25rem);
+  --fs-sm:.9375rem;
 
-  /* ---------- Skip link ---------- */
-  .skip {
-    position: absolute; left: -9999px; top: 0; z-index: 100;
-    background: var(--card-bg); color: var(--card-ink); padding: .7rem 1.1rem;
-    font-family: var(--text); font-size: 1rem; border-radius: 0 0 8px 0; text-decoration: none;
-  }
-  .skip:focus { left: 0; outline: 2px solid var(--card-accent); outline-offset: -2px; }
+  /* The light. Script eases these two numbers; with no script they rest at 0. */
+  --lx:0;
+  --ly:0;
+}
 
-  /* ---------- Canvas (live mode only) ---------- */
-  .orchard { display: none; position: fixed; inset: 0; width: 100%; height: 100%; z-index: 0; pointer-events: none; }
-  html.is-live .orchard { display: block; }
+/* One typeface, resolved per device, in this order:
+   1. Lucida Console, where the device has it (Windows).
+   2. Monaco, its sibling by the same designers (Mac).
+   3. Menlo (iPhone and iPad).
+   4. Otherwise a small downloaded file, Noto Sans Mono (Android, Linux). It is only
+      fetched when none of the three above is installed.
+   Lucida Console and Monaco have no bold, so the page uses one weight everywhere and
+   builds its hierarchy from size and colour. That keeps it identical across devices. */
+@font-face{font-family:"Page Mono";font-weight:400;font-style:normal;font-display:swap;
+  src:local("Lucida Console"),local("Monaco"),local("Menlo"),local("Menlo Regular"),url("assets/mono-fallback.woff2") format("woff2")}
 
-  /* ---------- Masthead ---------- */
-  .masthead {
-    position: absolute; top: 0; left: 0; right: 0; z-index: 20;
-    display: flex; align-items: center; justify-content: space-between; gap: 1.5rem;
-    padding: 1.15rem clamp(1.25rem, 5vw, 3rem);
-    color: #e4ebf3;
-  }
-  html.is-live .masthead { position: fixed; color: var(--ink); }
-  .brand {
-    display: inline-flex; align-items: center; gap: .6rem; text-decoration: none; color: inherit;
-    font-family: var(--display); font-size: 1.2rem; letter-spacing: .005em; white-space: nowrap;
-  }
-  .brand svg { width: 1.2rem; height: 1.2rem; fill: currentColor; opacity: .9; }
-  .masthead nav { display: flex; gap: clamp(1rem, 3vw, 2rem); }
-  .masthead nav a {
-    font-family: var(--text); font-size: .82rem; letter-spacing: .18em; text-transform: uppercase;
-    text-decoration: none; color: inherit; opacity: .78; transition: opacity .25s;
-  }
-  .masthead nav a:hover { opacity: 1; }
+/* Light mode: the same folds in white. Follows the system unless ?tone forces it. */
+@media (prefers-color-scheme:light){:root:not([data-theme=dark]){
+  --ink:#E5E4E1;--hi:#000;--text:#0B0B0A;--lo:#2B2A28;--chinar:#7A2606;--chinar-soft:rgba(106,33,4,.6);--line:rgba(0,0,0,.16);
+  --rock:url("assets/rock-light.webp");--veil:rgba(255,255,255,.66);--cut:0 1px 0 rgba(255,255,255,.7);--fold:#DEDEDB;--edge:rgba(255,255,255,.9);--grain:.05;color-scheme:light;
+}}
+:root[data-theme=light]{
+  --ink:#E5E4E1;--hi:#000;--text:#0B0B0A;--lo:#2B2A28;--chinar:#7A2606;--chinar-soft:rgba(106,33,4,.6);--line:rgba(0,0,0,.16);
+  --rock:url("assets/rock-light.webp");--veil:rgba(255,255,255,.66);--cut:0 1px 0 rgba(255,255,255,.7);--fold:#DEDEDB;--edge:rgba(255,255,255,.9);--grain:.05;color-scheme:light;
+}
+:root[data-theme=dark]{color-scheme:dark}
 
-  /* ---------- Layout ---------- */
-  main { position: relative; z-index: 1; outline: none; }
-  .wrap { max-width: 72rem; margin: 0 auto; padding: 0 clamp(1.25rem, 5vw, 3rem); }
-  .col { max-width: 40rem; }
-  .season { position: relative; color: var(--ink); }
-  .season-mark {
-    display: inline-flex; align-items: center; gap: .6rem;
-    font-family: var(--display); font-style: italic; font-weight: 400; font-size: 1.15rem; letter-spacing: .02em; color: var(--muted);
-  }
-  .season-mark svg { width: .95rem; height: .95rem; fill: currentColor; }
+*,*::before,*::after{box-sizing:border-box}
+html{font-synthesis:none}
+/* Type holds at 16px up to a 1440 screen, then grows a little with the display. */
+html{background:var(--ink);font-size:clamp(100%,.5vw + .55rem,118.75%);-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{
+  margin:0;position:relative;min-height:100vh;min-height:100svh;
+  font:400 var(--fs-body)/var(--lh) "Page Mono",monospace;
+  color:var(--text);
+  -webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;
+  text-rendering:optimizeLegibility;font-kerning:normal;
+  overflow-wrap:break-word;
+}
+::selection{background:var(--chinar);color:var(--ink)}
 
-  h1, h2, h3 { font-family: var(--display); font-weight: 400; margin: 0; letter-spacing: -.01em; text-wrap: balance; }
-  h2 { font-size: clamp(2rem, 3.6vw, 2.9rem); line-height: 1.1; margin-bottom: 1.4rem; }
+/* ---------- the surface ---------- */
+/* My own rock texture, one tile for dark and one for light, repeating in both directions down
+   the whole page. A veil of the page colour sits over it so the stone stays behind the words. */
+html{background-image:linear-gradient(var(--veil),var(--veil)),var(--rock);background-size:auto,min(658px,160vw) auto}
+/* Inscription: stone-cutter's letters, with the faintest cut edge. Nothing more. */
+body{text-shadow:var(--cut)}
 
-  .accent-word { color: var(--accent); }
-  .ext { font-size: .7em; vertical-align: .15em; margin-left: .15em; color: var(--accent); }
+/* ---------- the column ---------- */
+.page{position:relative;z-index:2;width:min(100% - 2*var(--pad),var(--measure));margin-inline:auto}
 
-  /* ---------- Static seasonal palette (reduced motion, no JS) ---------- */
-  html:not(.is-live) .season { background: linear-gradient(180deg, var(--bg0), var(--bg1)); }
-  html:not(.is-live) .season--winter { --bg0: #0b121b; --bg1: #151f2b; --ink: #e4ebf3; --muted: #93a1b4; --accent: #b9cfea; --rule: rgba(228,235,243,.16); --bark: #06090d; --leaves-vis: hidden; --blossom-vis: hidden; }
-  html:not(.is-live) .season--spring { --bg0: #f7f0e5; --bg1: #ebdfcf; --ink: #2b2119; --muted: #6f6156; --accent: #b4536a; --rule: rgba(43,33,25,.16); --bark: #3f2b21; --leaves-vis: hidden; --blossom-vis: visible; --blossom: #f1b9c3; }
-  html:not(.is-live) .season--summer { --bg0: #0e2317; --bg1: #17361f; --ink: #efe8d6; --muted: #a9b59b; --accent: #e3c67c; --rule: rgba(239,232,214,.16); --bark: #1b120c; --leaf-fill: #3f7d46; --leaf-fill-2: #63a052; --blossom-vis: hidden; }
-  html:not(.is-live) .season--autumn { --bg0: #3a1b12; --bg1: #1e110c; --ink: #f4e7d3; --muted: #c9a98a; --accent: #e9a54c; --rule: rgba(244,231,211,.16); --bark: #1b100a; --leaf-fill: #c8502a; --leaf-fill-2: #dfa43d; --blossom-vis: hidden; }
-  html:not(.is-live) .season--end { --bg0: #141d28; --bg1: #070b11; }
-  html.is-live .season { background: transparent; }
+.skip{position:absolute;left:1rem;top:-4rem;z-index:3;padding:.5rem .85rem;background:var(--hi);color:var(--ink);border-radius:.35rem;font-size:var(--fs-sm);text-decoration:none}
+.skip:focus{top:1rem}
 
-  /* Static ornament: one bough per season, leaves coloured by the season. Hidden in live mode (the canvas carries the tree). */
-  .bough { position: absolute; top: 0; left: 0; width: 100%; height: auto; max-height: 34vh; overflow: visible; pointer-events: none; }
-  html.is-live .bough { display: none; }
-  html:not(.is-live) .season--spring, html:not(.is-live) .season--summer, html:not(.is-live) .season--autumn { padding-top: calc(min(19vw, 34vh) + 3rem); }
-  html:not(.is-live) .season--winter:not(.season--end), html:not(.is-live) .season--spring, html:not(.is-live) .season--summer, html:not(.is-live) .season--autumn { padding-bottom: 14vh; }
+a{color:var(--chinar);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.22em;text-decoration-color:var(--chinar-soft)}
+a:hover{text-decoration-color:currentColor}
+a:focus-visible{outline:2px solid var(--chinar);outline-offset:3px;border-radius:2px;text-decoration-color:transparent}
+.skip:focus-visible{outline-color:var(--hi);outline-offset:2px}
 
-  /* ---------- Winter: the name ---------- */
-  .season--winter { padding-bottom: 42vh; }
-  .hero { min-height: 100vh; min-height: 100svh; display: grid; align-content: end; padding-bottom: 14vh; }
-  .hero .season-mark { margin-bottom: 1.6rem; }
-  .name {
-    font-size: clamp(3.1rem, 10.5vw, 8.2rem); line-height: .98; letter-spacing: -.02em; white-space: nowrap;
-    color: var(--ink);
-  }
-  html.js .name .frost { opacity: .14; filter: blur(10px); }
-  html.js .name.is-split .frost { opacity: 1; filter: none; }
-  html.is-static .name .frost { opacity: 1 !important; filter: none !important; }
-  .name .frost .ch { display: inline; will-change: opacity, filter; }
-  .kicker {
-    margin-top: 1.6rem; font-family: var(--text); font-size: .86rem; letter-spacing: .2em; text-transform: uppercase; color: var(--muted);
-  }
-  .cue { margin-top: 3.2rem; width: 1px; height: 3.4rem; background: linear-gradient(var(--muted), transparent); opacity: .7; }
+p{margin:0}
+p,li{text-wrap:pretty}
 
-  /* ---------- Spring: the hero line and About ---------- */
-  .season--spring { padding: 14vh 0 40vh; }
-  .hero-line {
-    font-family: var(--display); font-weight: 400; font-size: clamp(2.2rem, 5.4vw, 4.6rem); line-height: 1.08; letter-spacing: -.015em;
-    max-width: 16ch; text-wrap: balance; margin: 1.4rem 0 2.2rem;
-  }
-  .hero-line .w { display: inline-block; }
-  .lede { font-size: clamp(1.15rem, 1.6vw, 1.35rem); line-height: 1.55; max-width: 34em; color: var(--ink); }
-  .herolinks { display: flex; flex-wrap: wrap; gap: 1.2rem 2rem; margin-top: 2rem; }
-  .herolinks a, .body-link {
-    text-decoration: none; color: inherit; border-bottom: 1px solid var(--accent); padding-bottom: 1px; transition: color .25s;
-  }
-  .herolinks a { font-family: var(--text); font-size: 1rem; letter-spacing: .02em; }
-  .herolinks a:hover, .body-link:hover { color: var(--accent); }
-  .about { margin-top: 20vh; }
-  .about p + p { margin-top: 1.1rem; }
-  .clock { margin-top: 1.6rem !important; font-style: italic; color: var(--muted); }
-  .clock time { color: var(--ink); font-style: normal; }
-  .plate { margin: 3.2rem 0 0; display: flex; align-items: center; gap: 1.2rem; max-width: 30rem; }
-  .plate svg { width: 4.4rem; height: 4.4rem; flex: none; fill: var(--accent); opacity: .85; }
-  .plate figcaption { font-family: var(--text); font-size: .9rem; color: var(--muted); line-height: 1.45; }
-  .now { margin-top: 18vh; }
-  .plain { list-style: none; margin: 0; padding: 0; }
-  .plain li { padding: .9rem 0; border-top: 1px solid var(--rule); }
-  .plain li:last-child { border-bottom: 1px solid var(--rule); }
+.top{padding-top:clamp(4.5rem,16.5vh,9.5rem)}
+h1{
+  margin:0 0 clamp(1.1rem,2.4vh,1.5rem) -.04em;
+  font:400 var(--fs-name)/1.15 "Page Mono",monospace;
+  letter-spacing:-.005em;color:var(--hi);
+}
+.lead{font-size:var(--fs-lead);font-weight:400;line-height:1.3;letter-spacing:0;color:var(--hi);text-wrap:balance}
+.about{margin-top:clamp(1.4rem,2.8vh,1.9rem)}
 
-  /* ---------- Summer: the Work orchard ---------- */
-  .season--summer { padding: 16vh 0 20vh; }
-  .stage__head h2 { margin-top: 1rem; }
-  .row { display: grid; grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); gap: 1.6rem; margin-top: 3rem; }
-  .group {
-    grid-column: 1 / -1; font-family: var(--text); font-size: .82rem; letter-spacing: .2em; text-transform: uppercase; color: var(--muted);
-    margin-top: 1rem;
-  }
-  .fruit { position: relative; }
-  .fruit__card {
-    position: relative; background: var(--card-bg); color: var(--card-ink); border-radius: 18px 18px 22px 22px;
-    padding: 1.5rem 1.6rem 1.6rem; box-shadow: 0 1px 0 rgba(255,255,255,.4) inset, 0 18px 40px -22px rgba(0,0,0,.55);
-    overflow: hidden;
-  }
-  .fruit__leaf { position: absolute; top: .9rem; right: 1rem; width: 1.1rem; height: 1.1rem; fill: var(--card-accent); opacity: .6; }
-  .fruit .meta { font-family: var(--text); font-size: .78rem; letter-spacing: .18em; text-transform: uppercase; color: var(--card-muted); }
-  .fruit h3 { font-size: 1.55rem; line-height: 1.12; margin: .7rem 0 .55rem; color: var(--card-ink); }
-  .fruit h3 a { text-decoration: none; border-bottom: 1px solid var(--card-accent); transition: color .25s; }
-  .fruit h3 a:hover { color: var(--card-accent); }
-  .fruit h3 .ext { color: var(--card-accent); }
-  .fruit .for { font-style: italic; color: var(--card-accent); font-size: 1rem; margin: 0 0 .7rem; }
-  .fruit .for span { font-style: normal; font-size: .72rem; letter-spacing: .16em; text-transform: uppercase; color: var(--card-muted); margin-right: .5rem; }
-  .fruit p { font-size: .98rem; line-height: 1.5; color: var(--card-ink); }
+.sec{margin-top:clamp(3.75rem,9.5vh,5.75rem)}
+.label{display:flex;flex-wrap:wrap;align-items:baseline;gap:.1rem .8rem;margin-bottom:1.1rem}
+h2{margin:0;font:400 1.0625rem/1.45 "Page Mono",monospace;letter-spacing:.005em;color:var(--hi)}
+.note{font-size:var(--fs-sm);color:var(--lo)}
 
-  /* ---------- Autumn: the ledger and Off the screen ---------- */
-  .season--autumn { padding: 26vh 0 34vh; }
-  .ledger {
-    list-style: none; margin: 2.4rem 0 0; padding: 0;
-    display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2rem;
-  }
-  .ledger .num {
-    display: block; font-family: var(--display); font-size: clamp(3rem, 6vw, 5rem); line-height: 1; letter-spacing: -.02em;
-    font-variant-numeric: lining-nums; min-width: 3.4ch; color: var(--ink);
-  }
-  .ledger .what { display: block; margin-top: .7rem; color: var(--muted); font-size: 1rem; max-width: 22ch; line-height: 1.45; }
-  .off { margin-top: 20vh; }
+/* Now */
+.now{list-style:none;margin:0;padding:0}
+.now li{position:relative;padding-left:var(--indent)}
+.now li+li{margin-top:.6em}
+.now li::before{content:"";position:absolute;left:1.5px;top:calc(var(--lh)*.5em - 2px);width:4px;height:4px;border-radius:50%;background:var(--lo)}
 
-  /* ---------- Winter again: Contact ---------- */
-  .season--end { padding-bottom: 0; }
-  .season--end .wrap { min-height: 100vh; min-height: 100svh; display: grid; align-content: end; padding-bottom: 2.4rem; }
-  .season--end .season-mark { margin-bottom: 1.6rem; }
-  .links { list-style: none; padding: 0; margin: 0; max-width: 34rem; }
-  .links li { border-top: 1px solid var(--rule); }
-  .links li:last-child { border-bottom: 1px solid var(--rule); }
-  .links a {
-    display: flex; justify-content: space-between; align-items: baseline; gap: 1rem;
-    padding: 1rem 0; text-decoration: none; color: inherit; font-family: var(--display); font-size: 1.4rem;
-    transition: color .25s, padding-left .3s ease;
-  }
-  .links a .where { font-family: var(--text); font-size: .95rem; color: var(--muted); transition: color .25s; }
-  .links a:hover { color: var(--accent); padding-left: .5rem; }
-  .links a:hover .where { color: var(--accent); }
-  footer {
-    display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1.5rem;
-    margin-top: 12vh; padding-top: 1.6rem; border-top: 1px solid var(--rule);
-    font-family: var(--text); font-size: .85rem; letter-spacing: .06em; color: var(--muted);
-  }
+/* Since coming to Waterloo */
+.work+.work{margin-top:2.6rem}
+.work header{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 .9rem;margin-bottom:.6rem}
+h3{margin:0;font:400 var(--fs-h3)/1.35 "Page Mono",monospace;letter-spacing:-.013em;color:var(--hi)}
+.meta{font-size:var(--fs-sm);color:var(--lo)}
+.result{margin-top:.65rem;color:var(--hi);font-weight:400}
 
-  a:focus-visible, button:focus-visible, [tabindex]:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; border-radius: 2px; }
-  .fruit a:focus-visible { outline-color: var(--card-accent); }
+/* Before that, in Kashmir: the one real sequence on the page */
+.tl{list-style:none;margin:0;padding:0}
+/* --mid is the middle of an item's first line, which is where its mark sits. */
+.tl li{--mid:calc(var(--fs-sm)*var(--lh)*.5);position:relative;padding:0 0 1.35rem var(--indent)}
+.tl li:last-child{padding-bottom:0}
+.tl li::before{content:"";position:absolute;left:0;top:calc(var(--mid) - 3.5px);width:7px;height:7px;border-radius:50%;border:1px solid var(--lo);background:var(--ink)}
+.tl li::after{content:"";position:absolute;left:3px;top:calc(var(--mid) + 8.5px);bottom:calc(8.5px - var(--mid));width:1px;background:var(--line)}
+.tl li:last-child::after{content:none}
+.tl li:last-child::before{border-color:var(--chinar);background:var(--chinar)}
+.tl time{display:block;font-size:var(--fs-sm);line-height:var(--lh);color:var(--lo)}
+.tl .gap{display:none}
+/* Contact: the address, then three plainly underlined links */
+.reach{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.2rem 1.9rem;align-items:baseline}
+.reach li:first-child{flex-basis:100%;font-size:var(--fs-lead);font-weight:400}
+.reach a{display:inline-block;padding:.35rem 0;min-width:1.5rem;color:var(--hi);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.3em;text-decoration-color:var(--chinar)}
+.reach a:hover{color:var(--chinar)}
 
-  @media (max-width: 760px) {
-    .ledger { grid-template-columns: 1fr; gap: 1.6rem; }
-    .ledger .what { max-width: 30ch; }
-    .masthead { padding-top: 1rem; }
-    .masthead nav a { font-size: .72rem; letter-spacing: .12em; }
-    .brand { font-size: 1.05rem; }
-    .hero { padding-bottom: 12vh; }
-    .season--winter { padding-bottom: 34vh; }
-    .season--end { padding-bottom: 0; }
-    .season--spring { padding-bottom: 30vh; }
-    .season--autumn { padding: 20vh 0 26vh; }
-  }
+footer{margin-top:clamp(4.5rem,12vh,7.5rem);padding:1.4rem 0 clamp(3rem,8vh,5rem);border-top:1px solid var(--line);font-size:var(--fs-sm);color:var(--lo);
+  display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem 2rem}
+.where b{font-weight:400;color:var(--hi)}
+.clocks{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.3rem 1.6rem;font-variant-numeric:tabular-nums}
+.clocks time{color:var(--hi);margin-left:.45em}
+.clocks .here::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--chinar);margin-right:.55em;vertical-align:.12em}
 
-  /* ---------- Live mode: the pinned Work orchard ---------- */
-  html.has-stage .season--summer { padding: 0; }
-  html.has-stage .stage { height: var(--stage-h, 300svh); }
-  html.has-stage .stage__pin { position: sticky; top: 0; height: 100vh; height: 100svh; overflow: hidden; }
-  html.has-stage .stage__head { position: absolute; left: 0; right: 0; top: clamp(5.2rem, 11vh, 7rem); z-index: 2; pointer-events: none; }
-  html.has-stage .stage__head h2 { margin: .4rem 0 0; font-size: clamp(1.6rem, 3vw, 2.4rem); }
-  html.has-stage .row { position: absolute; inset: 0; display: block; margin: 0; padding: 0; max-width: none; will-change: transform; }
-  html.has-stage .stage__pin { width: 100%; }
-  html.has-stage .group {
-    position: absolute; margin: 0; left: calc(var(--x) - 3.2rem); top: var(--y); width: 6.4rem; text-align: center;
-    padding-top: .55rem;
-  }
-  html.has-stage .group::before {
-    content: ""; position: absolute; left: 50%; top: calc(-1 * var(--stem)); width: 1.5px; height: var(--stem); background: color-mix(in srgb, var(--bark) 55%, var(--ink));
-  }
-  html.has-stage .fruit {
-    position: absolute; left: calc(var(--x) - var(--card-w) / 2); top: var(--y); width: var(--card-w);
-    transform-origin: 50% calc(-1 * var(--stem));
-    animation: sway var(--sway-dur, 7s) ease-in-out infinite alternate; animation-delay: var(--sway-delay, 0s);
-  }
-  html.has-stage .fruit::before {
-    content: ""; position: absolute; left: 50%; top: calc(-1 * var(--stem)); width: 2px; height: var(--stem);
-    background: color-mix(in srgb, var(--bark) 55%, var(--ink)); transform: translateX(-1px);
-  }
-  html.has-stage .fruit__swing { transform-origin: 50% calc(-1 * var(--stem)); transition: rotate .7s cubic-bezier(.2,.8,.2,1), translate .7s cubic-bezier(.2,.8,.2,1); }
-  html.has-stage .fruit:hover .fruit__swing, html.has-stage .fruit:focus-within .fruit__swing { rotate: 2.2deg; translate: 0 5px; }
-  html.has-stage .fruit__card { transition: box-shadow .7s; }
-  html.has-stage .fruit:hover .fruit__card, html.has-stage .fruit:focus-within .fruit__card { box-shadow: 0 1px 0 rgba(255,255,255,.5) inset, 0 30px 50px -24px rgba(0,0,0,.6); }
-  html.has-stage .fruit__card::after {
-    content: ""; position: absolute; inset: 0; pointer-events: none;
-    background: linear-gradient(112deg, transparent 32%, rgba(255,250,235,.62) 50%, transparent 68%);
-    background-size: 260% 100%; background-position: 130% 0; transition: background-position 1.1s cubic-bezier(.3,.7,.2,1);
-  }
-  html.has-stage .fruit:hover .fruit__card::after, html.has-stage .fruit:focus-within .fruit__card::after { background-position: -30% 0; }
-  @keyframes sway { from { rotate: -.6deg; } to { rotate: .6deg; } }
+/* Room for the year beside its line; on a phone it sits above instead. */
+@media (min-width:35rem){
+  .tl li{--mid:calc(var(--lh)*.5em);display:grid;grid-template-columns:3.1rem minmax(0,1fr);column-gap:1.15rem;align-items:baseline}
+  .tl time{font-size:inherit}
+  .tl .gap{display:block}
+}
 
-  /* ---------- Lenis ---------- */
-  html.lenis, html.lenis body { height: auto; }
-  .lenis.lenis-smooth { scroll-behavior: auto !important; }
-  .lenis.lenis-smooth [data-lenis-prevent] { overscroll-behavior: contain; }
-  .lenis.lenis-stopped { overflow: hidden; }
+/* Wide screens: section names step out into the margin and the column stays centred. */
+@media (min-width:72rem){
+  .sec{display:grid;grid-template-columns:var(--label) minmax(0,1fr);column-gap:var(--gut);align-items:baseline;margin-left:calc(-1*(var(--label) + var(--gut)))}
+  .label{display:block;margin:0;text-align:right}
+  h2{font-size:.875rem}
+  .note{display:block;font-size:.875rem;margin-top:.1rem}
+}
 
-  /* ---------- Reduced motion: the calm static year ---------- */
-  @media (prefers-reduced-motion: reduce) {
-    html { scroll-behavior: auto !important; }
-    *, *::before, *::after { animation: none !important; transition: none !important; }
-    html.js .name .frost { opacity: 1; filter: none; }
-  }
+@media (max-width:34.99rem){
+  :root{--lh:1.56;--indent:1.5rem}
+  h2{font-size:var(--fs-body)}
+  .work header{display:block}
+  .work header .meta{margin-top:.05rem}
+}
+
+@media print{
+  html{background:#fff}
+  body{color:#111}
+  .sheet{display:none}
+  h1,h2,h3,.lead,.result{color:#000}
+  .note,.meta,.tl time,footer{color:#555}
+}
 </style>
-<script defer src="assets/js/vendor/gsap-3.15.1.min.js"></script>
-<script defer src="assets/js/vendor/ScrollTrigger-3.15.1.min.js"></script>
-<script defer src="assets/js/vendor/lenis-1.3.27.min.js"></script>
-<script defer src="assets/js/orchard.js?v=2"></script>
 </head>
 <body>
-  <a class="skip" href="#main">Skip to content</a>
+<a class="skip" href="#main">Skip to content</a>
 
-  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
-    <defs>
-      <symbol id="chinar" viewBox="-80 -112 160 160">
-        <path fill="currentColor" d="M-7.0 3.5 L-12.9 5.0 L-26.2 7.9 L-31.2 11.9 L-32.3 8.9 L-52.0 10.0 L-57.1 10.1 L-55.0 7.6 L-46.7 -0.8 L-47.0 -4.2 L-44.0 -2.9 L-37.9 -6.7 Q-32.2 -7.4 -39.9 -12.7 L-45.8 -18.7 L-52.8 -19.5 L-50.3 -23.9 L-55.8 -31.0 L-62.3 -32.6 L-59.7 -37.0 L-66.5 -48.8 L-69.3 -54.2 L-63.8 -53.6 L-51.6 -52.1 L-48.0 -55.8 L-45.3 -50.8 L-37.7 -48.7 L-34.1 -52.3 L-32.0 -46.6 L-25.4 -43.8 Q-18.8 -38.6 -19.0 -48.4 L-17.1 -58.4 L-20.9 -64.8 L-15.2 -65.5 L-12.1 -74.8 L-14.9 -81.2 L-9.1 -81.9 L-3.1 -94.1 L-0.0 -100.0 L3.1 -94.1 L9.1 -81.9 L14.9 -81.2 L12.1 -74.8 L15.2 -65.5 L20.9 -64.8 L17.1 -58.4 L19.0 -48.4 Q18.8 -38.6 25.4 -43.8 L32.0 -46.6 L34.1 -52.3 L37.7 -48.7 L45.3 -50.8 L48.0 -55.8 L51.6 -52.1 L63.8 -53.6 L69.3 -54.2 L66.5 -48.8 L59.7 -37.0 L62.3 -32.6 L55.8 -31.0 L50.3 -23.9 L52.8 -19.5 L45.8 -18.7 L39.9 -12.7 Q32.2 -7.4 37.9 -6.7 L44.0 -2.9 L47.0 -4.2 L46.7 -0.8 L55.0 7.6 L57.1 10.1 L52.0 10.0 L32.3 8.9 L31.2 11.9 L26.2 7.9 L12.9 5.0 L7.0 3.5 Q0.0 0.0 -7.0 3.5 Z"/>
-        <path fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" d="M0 2 Q0.8 20 5 40"/>
-      </symbol>
-      <symbol id="bough" viewBox="0 0 1200 230">
-        <g fill="none" stroke="var(--bark)" stroke-linecap="round" stroke-linejoin="round">
-          <path stroke-width="4" d="M-10 70 C 150 50, 300 100, 480 80 S 800 30, 1000 65 S 1150 90, 1215 70"/>
-          <path stroke-width="8" d="M-10 70 C 150 50, 300 100, 480 80 S 650 55, 740 45"/>
-          <path stroke-width="13" d="M-10 70 C 120 55, 230 85, 360 90"/>
-          <path stroke-width="3" d="M140 60 C 160 30, 190 15, 225 -5 M190 42 C 205 25, 225 20, 245 22"/>
-          <path stroke-width="3" d="M330 92 C 350 120, 365 150, 400 175 M360 128 C 380 125, 400 135, 410 150"/>
-          <path stroke-width="3" d="M560 68 C 590 35, 610 20, 650 5 M600 40 C 620 45, 640 40, 655 30"/>
-          <path stroke-width="2.5" d="M760 42 C 790 70, 810 100, 850 125 M795 78 C 815 75, 830 82, 845 95"/>
-          <path stroke-width="2.5" d="M930 62 C 950 30, 980 15, 1020 0 M960 38 C 975 45, 990 44, 1005 36"/>
-          <path stroke-width="2" d="M1060 72 C 1085 95, 1100 120, 1130 140"/>
-        </g>
-        <g style="visibility: var(--leaves-vis, visible)">
-          <use href="#chinar" width="160" height="160" x="-80" y="-112" transform="translate(228 -4) rotate(-20) scale(.21)" style="color: var(--leaf-fill)"/>
-          <use href="#chinar" width="160" height="160" x="-80" y="-112" transform="translate(246 24) rotate(40) scale(.17)" style="color: var(--leaf-fill-2, var(--leaf-fill))"/>
-          <use href="#chinar" width="160" height="160" x="-80" y="-112" transform="translate(402 178) rotate(150) scale(.2)" style="color: var(--leaf-fill)"/>
-          <use href="#chinar" width="160" height="160" x="-80" y="-112" transform="translate(412 152) rotate(120) scale(.16)" style="color: var(--leaf-fill-2, var(--leaf-fill))"/>
-          <use href="#chinar" width="160" height="160" x="-80" y="-112" transform="translate(652 6) rotate(-30) scale(.22)" style="color: var(--leaf-fill-2, var(--leaf-fill))"/>
-          <use href="#chinar" width="160" height="160" x="-80" y="-112" transform="translate(657 30) rotate(15) scale(.17)" style="color: var(--leaf-fill)"/>
-          <use href="#chinar" width="160" height="160" x="-80" y="-112" transform="translate(852 128) rotate(160) scale(.2)" style="color: var(--leaf-fill)"/>
-          <use href="#chinar" width="160" height="160" x="-80" y="-112" transform="translate(846 97) rotate(110) scale(.15)" style="color: var(--leaf-fill-2, var(--leaf-fill))"/>
-          <use href="#chinar" width="160" height="160" x="-80" y="-112" transform="translate(1022 2) rotate(-25) scale(.21)" style="color: var(--leaf-fill)"/>
-          <use href="#chinar" width="160" height="160" x="-80" y="-112" transform="translate(1006 38) rotate(35) scale(.16)" style="color: var(--leaf-fill-2, var(--leaf-fill))"/>
-          <use href="#chinar" width="160" height="160" x="-80" y="-112" transform="translate(1132 144) rotate(165) scale(.18)" style="color: var(--leaf-fill)"/>
-          <use href="#chinar" width="160" height="160" x="-80" y="-112" transform="translate(300 96) rotate(170) scale(.15)" style="color: var(--leaf-fill-2, var(--leaf-fill))"/>
-          <use href="#chinar" width="160" height="160" x="-80" y="-112" transform="translate(520 84) rotate(175) scale(.17)" style="color: var(--leaf-fill)"/>
-        </g>
-        <g fill="var(--blossom, #f1b9c3)" style="visibility: var(--blossom-vis, hidden)">
-          <circle cx="226" cy="-2" r="7"/><circle cx="240" cy="10" r="5"/><circle cx="248" cy="23" r="6"/><circle cx="212" cy="12" r="4"/>
-          <circle cx="401" cy="176" r="7"/><circle cx="388" cy="162" r="5"/><circle cx="411" cy="151" r="6"/><circle cx="372" cy="140" r="4"/>
-          <circle cx="651" cy="6" r="7"/><circle cx="636" cy="18" r="5"/><circle cx="656" cy="30" r="6"/><circle cx="620" cy="36" r="4"/>
-          <circle cx="851" cy="126" r="7"/><circle cx="836" cy="112" r="5"/><circle cx="846" cy="96" r="6"/><circle cx="818" cy="98" r="4"/>
-          <circle cx="1021" cy="2" r="7"/><circle cx="1006" cy="36" r="6"/><circle cx="992" cy="22" r="5"/><circle cx="1131" cy="142" r="6"/>
-          <circle cx="300" cy="98" r="5"/><circle cx="520" cy="86" r="5"/><circle cx="160" cy="46" r="4"/><circle cx="700" cy="58" r="4"/>
-        </g>
-      </symbol>
-    </defs>
-  </svg>
-
-  <canvas class="orchard" id="orchard" aria-hidden="true"></canvas>
-
-  <header class="masthead">
-    <a class="brand" href="#top" aria-label="Yahya Hashme, back to top">
-      <svg aria-hidden="true"><use href="#chinar"/></svg>
-      Yahya Hashme
-    </a>
-    <nav aria-label="Sections">
-      <a href="#work">Work</a>
-      <a href="#about">About</a>
-      <a href="#contact">Contact</a>
-    </nav>
+<div class="page">
+  <header class="top">
+    <h1>Hi, I&rsquo;m Yahya.</h1>
+    <p class="lead">I study Software Engineering at Waterloo. I like hard problems, and I like solving them properly.</p>
   </header>
 
-  <main id="main" tabindex="-1">
+  <main id="main">
+    <p class="about">I grew up in Kashmir after moving there from Saudi Arabia in 2015, and I&rsquo;m now in my first year at the University of Waterloo. A lot of what I work on starts with something I noticed back home.</p>
 
-    <section class="season season--winter" id="top" aria-labelledby="name">
-      <svg class="bough" viewBox="0 0 1200 230" aria-hidden="true"><use href="#bough"/></svg>
-      <div class="wrap hero">
-        <p class="season-mark"><svg aria-hidden="true"><use href="#chinar"/></svg>Winter</p>
-        <h1 class="name" id="name"><span class="sr-only">Yahya Hashme</span><span class="frost" aria-hidden="true">Yahya Hashme</span></h1>
-        <p class="kicker">Software Engineering · Waterloo · from Kashmir</p>
-        <div class="cue" aria-hidden="true"></div>
+    <section class="sec" aria-labelledby="h-now">
+      <div class="label">
+        <h2 id="h-now">Now</h2>
+        <p class="note">Updated December 2026</p>
+      </div>
+      <ul class="now">
+        <li>Finishing my first term at Waterloo.</li>
+        <li>Building <a href="https://thekashmirtimeline.com">The Kashmir Timeline</a>, a walkable 3D museum of Kashmir&rsquo;s history.</li>
+        <li>Started training calisthenics and injured my shoulders. Now figuring out how to get back, and sharing the story on <a href="https://kashmiristhenics.com">Kashmiristhenics</a>.</li>
+        <li>Did my first hackathon recently and really enjoyed it. I&rsquo;ll be doing a lot more in the coming months.</li>
+      </ul>
+    </section>
+
+    <section class="sec" aria-labelledby="h-work">
+      <div class="label"><h2 id="h-work">Since coming to Waterloo</h2></div>
+      <div>
+        <article class="work">
+          <header>
+            <h3><a href="https://relay-sv.vercel.app">Relay</a></h3>
+            <p class="meta">November 2026, team of four</p>
+          </header>
+          <p>Neighbourhood shops in El&nbsp;Salvador still pay their distributors mostly in cash, and short-term credit is hard for them to get. I grew up somewhere money still mostly moves in cash, so the problem felt familiar. Relay lets a shop pay in digital dollars on Stellar, or take 7-day credit from a pool of lenders, with a limit that grows every time it repays on time. I wrote the Rust smart contract that handles the lending and the app around it: payments, sign-in, fraud checks and deployment.</p>
+          <p class="result">Finished top 5 of 60+ teams at the Velocity x Stellar challenge.</p>
+        </article>
+        <article class="work">
+          <header>
+            <h3><a href="https://github.com/jackwwinstanley/fortres">Fortres</a></h3>
+            <p class="meta">November 2026, with a teammate, for an IBM challenge</p>
+          </header>
+          <p>Security teams cannot patch every vulnerability in the public CVE record, and only a few are ever used in real attacks. Fortres ranked 72,670 newly published CVEs by how likely that was, using only what was known at the time.</p>
+          <p class="result">Flagging under 1% of them, it caught 27 of the 75 later added to CISA&rsquo;s list of known exploited vulnerabilities: 2.5 times better than EPSS, the industry-standard score.</p>
+        </article>
       </div>
     </section>
 
-    <section class="season season--spring" id="about" aria-labelledby="about-h">
-      <svg class="bough" viewBox="0 0 1200 230" aria-hidden="true"><use href="#bough"/></svg>
-      <div class="wrap">
-        <p class="season-mark"><svg aria-hidden="true"><use href="#chinar"/></svg>Spring</p>
-        <p class="hero-line" id="intro"><span class="sr-only">I build useful things for the people around me.</span><span class="words" aria-hidden="true">I build useful things for the people around me.</span></p>
-        <div class="col" data-reveal>
-          <p class="lede">I'm Yahya. Most of what I've built started with a problem sitting right in front of me: a timetable that kept failing, student clubs that collapsed when their founders left, and a place most people will never get to visit.</p>
-          <div class="herolinks">
-            <a href="mailto:hello@yahyahashme.com">Email</a>
-            <a href="https://github.com/yahyahashme" target="_blank" rel="noopener">GitHub</a>
-            <a href="https://thekashmirtimeline.com" target="_blank" rel="noopener">The Kashmir Timeline</a>
-          </div>
-        </div>
-
-        <div class="about col" data-reveal>
-          <h2 id="about-h">From Kashmir, now in Waterloo</h2>
-          <p>I'm in my first year of Software Engineering at Waterloo, on the co-op stream. Before this, I spent most of school building things meant to outlast me: the school's first student clubs, a school-wide rulebook, its first Model UN, and a timetable used by 1,500 people. I'm now putting that same habit into software and design.</p>
-          <p>I grew up around my family's orchards in Kashmir, which is where a couple of my projects come from too. The leaf at the top of this page is a chinar, Kashmir's best-known tree and a near-twin of the maple.</p>
-          <p>I'm drawn to web and app design with a clean, minimal feel, to products that are genuinely useful, and to the craft of keeping software simple.</p>
-          <p class="clock" id="clock" hidden>Right now it's <time id="t-waterloo"></time> in Waterloo and <time id="t-kashmir"></time> in Kashmir.</p>
-          <figure class="plate">
-            <svg role="img" aria-labelledby="fig-cap"><use href="#chinar"/></svg>
-            <figcaption id="fig-cap">Fig. 1 — Chinar leaf, <i>Platanus orientalis</i>, the tree of Kashmir</figcaption>
-          </figure>
-        </div>
-
-        <div class="now col" id="now" data-reveal>
-          <h2 id="now-h">Now</h2>
-          <ul class="plain" aria-labelledby="now-h">
-            <li>First year of Software Engineering at Waterloo, on the co-op stream.</li>
-            <li>Building <span class="accent-word">The Kashmir Timeline</span>, a 3D museum of Kashmir's history and landmarks.</li>
-            <li>Sketching a daily web game built around a quick estimation challenge.</li>
-          </ul>
-        </div>
+    <section class="sec" aria-labelledby="h-before">
+      <div class="label"><h2 id="h-before">Before that, in Kashmir</h2></div>
+      <div>
+        <ol class="tl">
+          <li><time datetime="2015">2015</time><span>Moved from Saudi Arabia to Kashmir.</span></li>
+          <li><time datetime="2021">2021</time><span>Joined Foundation World School, the only A&nbsp;Level school there.</span></li>
+          <li><time datetime="2023">2023</time><span>Rebuilt the timetable for the entire high school. First drafts in October, a trial the next April, then adopted in full.</span></li>
+          <li><time datetime="2024-10">2024</time><span>Started the Future Pioneers Forum in October with two friends. We went on to start the school&rsquo;s first five clubs and events like Model UNs. When I led the maths club, I also ran tutoring sessions.</span></li>
+          <li><time datetime="2025">2025</time><span>Student Council President. Led the council, enforced school policy better, ran school-wide events better, started the sports council, and captained the varsity basketball team. Also started a school charity: a donation box in every classroom, collected on Fridays for the security guards, janitors, bus drivers and conductors who needed it.</span></li>
+          <li><time datetime="2026">2026</time><span>Finished school in March. Started at Waterloo in September.</span></li>
+        </ol>
       </div>
     </section>
 
-    <section class="season season--summer" id="work" aria-labelledby="work-h">
-      <svg class="bough" viewBox="0 0 1200 230" aria-hidden="true"><use href="#bough"/></svg>
-      <div class="stage" id="stage">
-        <div class="stage__pin">
-          <div class="wrap stage__head">
-            <p class="season-mark"><svg aria-hidden="true"><use href="#chinar"/></svg>Summer</p>
-            <h2 id="work-h">Built for people</h2>
-          </div>
-          <div class="wrap row" id="row">
-            <p class="group">Software</p>
-            <article class="fruit">
-              <div class="fruit__swing"><div class="fruit__card">
-                <svg class="fruit__leaf" aria-hidden="true"><use href="#chinar"/></svg>
-                <p class="meta">2026 · live</p>
-                <h3><a href="https://thekashmirtimeline.com" target="_blank" rel="noopener">The Kashmir Timeline</a> <span class="ext" aria-hidden="true">&#8599;</span></h3>
-                <p class="for"><span>For</span>people who will never get to visit Kashmir</p>
-                <p>A first-person, walkable 3D museum of Kashmir's history and landmarks. Built as a fast static site so it holds up under real traffic.</p>
-              </div></div>
-            </article>
-            <article class="fruit">
-              <div class="fruit__swing"><div class="fruit__card">
-                <svg class="fruit__leaf" aria-hidden="true"><use href="#chinar"/></svg>
-                <p class="meta">In progress</p>
-                <h3>Daily web game</h3>
-                <p class="for"><span>For</span>anyone up for a quick daily challenge</p>
-                <p>An estimation challenge in the spirit of Wordle and Human Benchmark. Early days.</p>
-              </div></div>
-            </article>
-
-            <p class="group">At school</p>
-            <article class="fruit">
-              <div class="fruit__swing"><div class="fruit__card">
-                <svg class="fruit__leaf" aria-hidden="true"><use href="#chinar"/></svg>
-                <p class="meta">School-wide</p>
-                <h3>School-wide timetable redesign</h3>
-                <p class="for"><span>For</span>1,500 students</p>
-                <p>Worked out why the timetable kept failing, drafted a full replacement, and refined it over four months with administration until it was adopted school-wide.</p>
-              </div></div>
-            </article>
-            <article class="fruit">
-              <div class="fruit__swing"><div class="fruit__card">
-                <svg class="fruit__leaf" aria-hidden="true"><use href="#chinar"/></svg>
-                <p class="meta">Founder</p>
-                <h3>Future Pioneers Forum</h3>
-                <p class="for"><span>For</span>every student club, after its founders leave</p>
-                <p>Built the approval and handover process every student club now follows, so clubs stopped collapsing whenever their founders left.</p>
-              </div></div>
-            </article>
-            <article class="fruit">
-              <div class="fruit__swing"><div class="fruit__card">
-                <svg class="fruit__leaf" aria-hidden="true"><use href="#chinar"/></svg>
-                <p class="meta">President</p>
-                <h3>Student Council</h3>
-                <p class="for"><span>For</span>the whole school</p>
-                <p>Founded the school's first five student-led clubs, wrote a school-wide rulebook so discipline followed real policy, and ran the school's first Model UN as Secretary General.</p>
-              </div></div>
-            </article>
-            <article class="fruit">
-              <div class="fruit__swing"><div class="fruit__card">
-                <svg class="fruit__leaf" aria-hidden="true"><use href="#chinar"/></svg>
-                <p class="meta">Founder</p>
-                <h3>School Math Society</h3>
-                <p class="for"><span>For</span>juniors looking for another way into a problem</p>
-                <p>Ran weekly tutoring built around different ways into a problem, and trained juniors to keep the sessions running after each cohort moved on.</p>
-              </div></div>
-            </article>
-          </div>
-        </div>
-      </div>
+    <section class="sec" aria-labelledby="h-contact">
+      <div class="label"><h2 id="h-contact">Contact</h2></div>
+      <ul class="reach">
+        <li><a href="mailto:hello@yahyahashme.com">hello@yahyahashme.com</a></li>
+        <li><a href="https://github.com/yahyahashme">GitHub</a></li>
+        <li><a href="https://linkedin.com/in/yahyahashme">LinkedIn</a></li>
+        <li><a href="https://x.com/yahyahashme">X</a></li>
+      </ul>
     </section>
-
-    <section class="season season--autumn" id="offscreen" aria-labelledby="off-h">
-      <svg class="bough" viewBox="0 0 1200 230" aria-hidden="true"><use href="#bough"/></svg>
-      <div class="wrap">
-        <p class="season-mark"><svg aria-hidden="true"><use href="#chinar"/></svg>Autumn</p>
-        <ul class="ledger" aria-label="Built so far">
-          <li><span class="num" data-count="1500">1,500</span><span class="what">students on a timetable I redesigned</span></li>
-          <li><span class="num" data-count="5">5</span><span class="what">student-led clubs I founded, my school's first</span></li>
-          <li><span class="num" data-count="1">1</span><span class="what">3D museum of Kashmir you can walk through</span></li>
-        </ul>
-        <div class="off col" data-reveal>
-          <h2 id="off-h">Off the screen</h2>
-          <p>I train calisthenics and post it at <a class="body-link" href="https://kashmiristhenics.com" target="_blank" rel="noopener">Kashmiristhenics</a>. I captained varsity basketball and soccer, was an iCode Global Hackathon finalist, and took A Levels in Mathematics, Physics and Chemistry (A in each).</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="season season--winter season--end" id="contact" aria-labelledby="contact-h">
-      <svg class="bough" viewBox="0 0 1200 230" aria-hidden="true"><use href="#bough"/></svg>
-      <div class="wrap">
-        <div data-reveal>
-          <p class="season-mark"><svg aria-hidden="true"><use href="#chinar"/></svg>Winter</p>
-          <h2 id="contact-h">Say hello</h2>
-          <ul class="links">
-            <li><a href="mailto:hello@yahyahashme.com"><span>Email</span><span class="where">hello@yahyahashme.com</span></a></li>
-            <li><a href="https://github.com/yahyahashme" target="_blank" rel="noopener"><span>GitHub</span><span class="where">code &#8599;</span></a></li>
-            <li><a href="https://x.com/yahyahashme" target="_blank" rel="noopener"><span>X</span><span class="where">@yahyahashme &#8599;</span></a></li>
-            <li><a href="https://linkedin.com/in/yahyahashme" target="_blank" rel="noopener"><span>LinkedIn</span><span class="where">the formal one &#8599;</span></a></li>
-          </ul>
-        </div>
-        <footer>
-          <span>Yahya Hashme</span>
-          <span>Waterloo, ON · Kashmir</span>
-        </footer>
-      </div>
-    </section>
-
   </main>
+
+  <footer>
+    <p class="where">Currently in: <b id="here">Waterloo</b></p>
+    <ul class="clocks" id="clocks" aria-label="Local time" hidden></ul>
+  </footer>
+</div>
+
+<script>
+/* ======================================================================
+   WHERE I AM. Change this one line when I travel.
+   Waterloo and Kashmir always show their time in the footer. If "here" is
+   anywhere else, that place is added as a third clock.
+   Examples:  { city: 'Kashmir',  timeZone: 'Asia/Kolkata' }
+              { city: 'San Francisco', timeZone: 'America/Los_Angeles' }
+   ====================================================================== */
+var HERE = { city: 'Waterloo', timeZone: 'America/Toronto' };
+
+(function () {
+  'use strict';
+  var HOMES = [{ city: 'Waterloo', timeZone: 'America/Toronto' }, { city: 'Kashmir', timeZone: 'Asia/Kolkata' }];
+  var list = document.getElementById('clocks'), label = document.getElementById('here');
+  if (!list || !label || !window.Intl) return;
+  var same = function (a, b) { return a.toLowerCase() === b.toLowerCase() || (/^(kashmir|srinagar)$/i.test(a) && /^(kashmir|srinagar)$/i.test(b)); };
+  var places = HOMES.slice();
+  if (!HOMES.some(function (h) { return same(h.city, HERE.city); })) places.unshift(HERE);
+  var forced = /[?&]t=([^&]+)/.exec(location.search), offset = 0;
+  if (forced) { var ms = Date.parse(decodeURIComponent(forced[1])); if (!isNaN(ms)) offset = ms - Date.now(); }
+  var rows;
+  try {
+    rows = places.map(function (p) {
+      var li = document.createElement('li'), name = document.createElement('span'), time = document.createElement('time');
+      if (same(p.city, HERE.city)) li.className = 'here';
+      name.textContent = p.city; li.appendChild(name); li.appendChild(time); list.appendChild(li);
+      return { time: time, fmt: new Intl.DateTimeFormat('en-CA', { timeZone: p.timeZone, hour: 'numeric', minute: '2-digit', hour12: true }) };
+    });
+  } catch (e) { list.textContent = ''; return; }   // an unknown time zone: show no clocks rather than a wrong one
+  label.textContent = HERE.city;
+  var shown = '';
+  function tick() {
+    var now = new Date(Date.now() + offset), key = Math.floor(now.getTime() / 60000);
+    if (key === shown) return; shown = key;
+    rows.forEach(function (r) { r.time.textContent = r.fmt.format(now).replace(/\s?([ap])\.?m\.?/i, function (m, a) { return ' ' + a.toLowerCase() + 'm'; }); r.time.dateTime = now.toISOString(); });
+  }
+  tick(); list.hidden = false; setInterval(tick, 1000);
+})();
+</script>
+
+
 </body>
 </html>
