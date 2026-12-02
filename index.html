@@ -12,27 +12,27 @@
 <meta property="og:url" content="https://yahyahashme.com">
 <link rel="canonical" href="https://yahyahashme.com">
 <meta name="theme-color" content="#050505" media="(prefers-color-scheme: dark)">
-<meta name="theme-color" content="#d1cfca" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#e5e4e1" media="(prefers-color-scheme: light)">
 <meta name="color-scheme" content="dark light">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3ClinearGradient id='l' gradientUnits='userSpaceOnUse' x1='47' y1='15' x2='24' y2='41'%3E%3Cstop offset='0' stop-color='%23fff6ec' stop-opacity='0'/%3E%3Cstop offset='.03' stop-color='%23fff6ec' stop-opacity='.38'/%3E%3Cstop offset='1' stop-color='%23fff6ec' stop-opacity='0'/%3E%3C/linearGradient%3E%3Crect width='64' height='64' rx='15' fill='%23050505'/%3E%3Crect width='64' height='64' rx='15' fill='url(%23l)'/%3E%3Ccircle cx='21' cy='44' r='7' fill='%23E9612F'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=EB+Garamond:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=EB+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
 <style>
 /* ----------------------------------------------------------------------
    One sheet of black satin (or, in light mode, white), a few folds of light
    in it. Everything else is still.
    ---------------------------------------------------------------------- */
 :root{
-  --ink:#0c0c0c;                     /* the sheet itself */
-  --hi:#FBF9F5;                      /* greeting, lead, headings */
-  --text:#E6E1DA;                    /* body */
-  --lo:#C2BCB4;                      /* dates, notes, footer */
+  --ink:#070707;                     /* the sheet itself */
+  --hi:#FFFFFF;                      /* greeting, lead, headings */
+  --text:#F2EEE8;                    /* body */
+  --lo:#D0CAC2;                      /* dates, notes, footer */
   --chinar:#FF8350;                  /* links and one small dot, nothing else */
   --chinar-soft:rgba(238,108,58,.45);
   --line:rgba(255,243,228,.16);
   --rock:url("assets/rock-dark.webp");
-  --veil:rgba(0,0,0,.5);--cut:0 1px 1px rgba(0,0,0,.9);
+  --veil:rgba(0,0,0,.7);--cut:0 1px 2px rgba(0,0,0,1);
   --fold:#272727;                    /* the brightest a fold of the sheet gets */
   --edge:rgba(255,255,255,.3);       /* the thin line of light on a fold's edge */
   --grain:.09;
@@ -57,12 +57,12 @@
 
 /* Light mode: the same folds in white. Follows the system unless ?tone forces it. */
 @media (prefers-color-scheme:light){:root:not([data-theme=dark]){
-  --ink:#D1CFCA;--hi:#000;--text:#141412;--lo:#33322F;--chinar:#7A2606;--chinar-soft:rgba(106,33,4,.6);--line:rgba(0,0,0,.16);
-  --rock:url("assets/rock-light.webp");--veil:rgba(255,255,255,.42);--cut:0 1px 0 rgba(255,255,255,.5);--fold:#DEDEDB;--edge:rgba(255,255,255,.9);--grain:.05;color-scheme:light;
+  --ink:#E5E4E1;--hi:#000;--text:#0B0B0A;--lo:#2B2A28;--chinar:#7A2606;--chinar-soft:rgba(106,33,4,.6);--line:rgba(0,0,0,.16);
+  --rock:url("assets/rock-light.webp");--veil:rgba(255,255,255,.66);--cut:0 1px 0 rgba(255,255,255,.7);--fold:#DEDEDB;--edge:rgba(255,255,255,.9);--grain:.05;color-scheme:light;
 }}
 :root[data-theme=light]{
-  --ink:#D1CFCA;--hi:#000;--text:#141412;--lo:#33322F;--chinar:#7A2606;--chinar-soft:rgba(106,33,4,.6);--line:rgba(0,0,0,.16);
-  --rock:url("assets/rock-light.webp");--veil:rgba(255,255,255,.42);--cut:0 1px 0 rgba(255,255,255,.5);--fold:#DEDEDB;--edge:rgba(255,255,255,.9);--grain:.05;color-scheme:light;
+  --ink:#E5E4E1;--hi:#000;--text:#0B0B0A;--lo:#2B2A28;--chinar:#7A2606;--chinar-soft:rgba(106,33,4,.6);--line:rgba(0,0,0,.16);
+  --rock:url("assets/rock-light.webp");--veil:rgba(255,255,255,.66);--cut:0 1px 0 rgba(255,255,255,.7);--fold:#DEDEDB;--edge:rgba(255,255,255,.9);--grain:.05;color-scheme:light;
 }
 :root[data-theme=dark]{color-scheme:dark}
 
@@ -71,7 +71,7 @@
 html{background:var(--ink);font-size:clamp(100%,.5vw + .55rem,118.75%);-webkit-text-size-adjust:100%;text-size-adjust:100%}
 body{
   margin:0;position:relative;min-height:100vh;min-height:100svh;
-  font:500 var(--fs-body)/var(--lh) "EB Garamond",Georgia,"Times New Roman",serif;
+  font:600 var(--fs-body)/var(--lh) "EB Garamond",Georgia,"Times New Roman",serif;
   color:var(--text);
   -webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;
   text-rendering:optimizeLegibility;font-kerning:normal;
@@ -106,7 +106,7 @@ h1{
   font:700 var(--fs-name)/1.15 Cinzel,"EB Garamond",Georgia,serif;
   letter-spacing:.01em;color:var(--hi);
 }
-.lead{font-size:var(--fs-lead);font-weight:600;line-height:1.3;letter-spacing:0;color:var(--hi);text-wrap:balance}
+.lead{font-size:var(--fs-lead);font-weight:700;line-height:1.3;letter-spacing:0;color:var(--hi);text-wrap:balance}
 .about{margin-top:clamp(1.4rem,2.8vh,1.9rem)}
 
 .sec{margin-top:clamp(3.75rem,9.5vh,5.75rem)}
@@ -125,7 +125,7 @@ h2{margin:0;font:700 1.0625rem/1.45 Cinzel,"EB Garamond",Georgia,serif;letter-sp
 .work header{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 .9rem;margin-bottom:.6rem}
 h3{margin:0;font:700 var(--fs-h3)/1.35 "EB Garamond",Georgia,serif;letter-spacing:-.013em;color:var(--hi)}
 .meta{font-size:var(--fs-sm);color:var(--lo)}
-.result{margin-top:.65rem;color:var(--hi);font-weight:600}
+.result{margin-top:.65rem;color:var(--hi);font-weight:700}
 
 /* Before that, in Kashmir: the one real sequence on the page */
 .tl{list-style:none;margin:0;padding:0}
