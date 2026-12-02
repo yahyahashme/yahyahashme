@@ -12,19 +12,19 @@
 <meta property="og:url" content="https://yahyahashme.com">
 <link rel="canonical" href="https://yahyahashme.com">
 <meta name="theme-color" content="#050505" media="(prefers-color-scheme: dark)">
-<meta name="theme-color" content="#b3b1ab" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#d1cfca" media="(prefers-color-scheme: light)">
 <meta name="color-scheme" content="dark light">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3ClinearGradient id='l' gradientUnits='userSpaceOnUse' x1='47' y1='15' x2='24' y2='41'%3E%3Cstop offset='0' stop-color='%23fff6ec' stop-opacity='0'/%3E%3Cstop offset='.03' stop-color='%23fff6ec' stop-opacity='.38'/%3E%3Cstop offset='1' stop-color='%23fff6ec' stop-opacity='0'/%3E%3C/linearGradient%3E%3Crect width='64' height='64' rx='15' fill='%23050505'/%3E%3Crect width='64' height='64' rx='15' fill='url(%23l)'/%3E%3Ccircle cx='21' cy='44' r='7' fill='%23E9612F'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500&family=Unbounded:wght@300&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=EB+Garamond:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
 <style>
 /* ----------------------------------------------------------------------
    One sheet of black satin (or, in light mode, white), a few folds of light
    in it. Everything else is still.
    ---------------------------------------------------------------------- */
 :root{
-  --ink:#181818;                     /* the sheet itself */
+  --ink:#0c0c0c;                     /* the sheet itself */
   --hi:#FBF9F5;                      /* greeting, lead, headings */
   --text:#E6E1DA;                    /* body */
   --lo:#C2BCB4;                      /* dates, notes, footer */
@@ -32,23 +32,23 @@
   --chinar-soft:rgba(238,108,58,.45);
   --line:rgba(255,243,228,.16);
   --rock:url("assets/rock-dark.webp");
-  --shade:.62;--lip:.26;
+  --veil:rgba(0,0,0,.5);--cut:0 1px 1px rgba(0,0,0,.9);
   --fold:#272727;                    /* the brightest a fold of the sheet gets */
   --edge:rgba(255,255,255,.3);       /* the thin line of light on a fold's edge */
   --grain:.09;
 
-  --measure:35rem;
+  --measure:37rem;
   --pad:clamp(1.5rem,6.4vw,3rem);
   --label:12.5rem;
-  --lh:1.62;
+  --lh:1.48;
   --indent:1.75rem;                  /* marks sit at the column edge, text starts here */
   --gut:3rem;
 
-  --fs-name:clamp(1.5rem,1.2rem + 1.4vw,2.125rem);
-  --fs-lead:clamp(1.3125rem,1.13rem + .82vw,1.625rem);
-  --fs-body:clamp(1.0625rem,1.02rem + .2vw,1.125rem);
-  --fs-h3:clamp(1.1875rem,1.12rem + .3vw,1.3125rem);
-  --fs-sm:.9375rem;
+  --fs-name:clamp(1.75rem,1.4rem + 1.6vw,2.5rem);
+  --fs-lead:clamp(1.5rem,1.3rem + .9vw,1.875rem);
+  --fs-body:clamp(1.25rem,1.2rem + .25vw,1.375rem);
+  --fs-h3:clamp(1.4375rem,1.35rem + .4vw,1.625rem);
+  --fs-sm:1.125rem;
 
   /* The light. Script eases these two numbers; with no script they rest at 0. */
   --lx:0;
@@ -57,12 +57,12 @@
 
 /* Light mode: the same folds in white. Follows the system unless ?tone forces it. */
 @media (prefers-color-scheme:light){:root:not([data-theme=dark]){
-  --ink:#B3B1AB;--hi:#0A0A09;--text:#161614;--lo:#2A2927;--chinar:#6A2104;--chinar-soft:rgba(106,33,4,.6);--line:rgba(0,0,0,.16);
-  --rock:url("assets/rock-light.webp");--shade:.6;--lip:.85;--fold:#DEDEDB;--edge:rgba(255,255,255,.9);--grain:.05;color-scheme:light;
+  --ink:#D1CFCA;--hi:#000;--text:#141412;--lo:#33322F;--chinar:#7A2606;--chinar-soft:rgba(106,33,4,.6);--line:rgba(0,0,0,.16);
+  --rock:url("assets/rock-light.webp");--veil:rgba(255,255,255,.42);--cut:0 1px 0 rgba(255,255,255,.5);--fold:#DEDEDB;--edge:rgba(255,255,255,.9);--grain:.05;color-scheme:light;
 }}
 :root[data-theme=light]{
-  --ink:#B3B1AB;--hi:#0A0A09;--text:#161614;--lo:#2A2927;--chinar:#6A2104;--chinar-soft:rgba(106,33,4,.6);--line:rgba(0,0,0,.16);
-  --rock:url("assets/rock-light.webp");--shade:.6;--lip:.85;--fold:#DEDEDB;--edge:rgba(255,255,255,.9);--grain:.05;color-scheme:light;
+  --ink:#D1CFCA;--hi:#000;--text:#141412;--lo:#33322F;--chinar:#7A2606;--chinar-soft:rgba(106,33,4,.6);--line:rgba(0,0,0,.16);
+  --rock:url("assets/rock-light.webp");--veil:rgba(255,255,255,.42);--cut:0 1px 0 rgba(255,255,255,.5);--fold:#DEDEDB;--edge:rgba(255,255,255,.9);--grain:.05;color-scheme:light;
 }
 :root[data-theme=dark]{color-scheme:dark}
 
@@ -71,7 +71,7 @@
 html{background:var(--ink);font-size:clamp(100%,.5vw + .55rem,118.75%);-webkit-text-size-adjust:100%;text-size-adjust:100%}
 body{
   margin:0;position:relative;min-height:100vh;min-height:100svh;
-  font:400 var(--fs-body)/var(--lh) Onest,"Helvetica Neue",Arial,sans-serif;
+  font:500 var(--fs-body)/var(--lh) "EB Garamond",Georgia,"Times New Roman",serif;
   color:var(--text);
   -webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;
   text-rendering:optimizeLegibility;font-kerning:normal;
@@ -80,16 +80,11 @@ body{
 ::selection{background:var(--chinar);color:var(--ink)}
 
 /* ---------- the surface ---------- */
-/* My own rock texture, one tile for dark and one for light. It repeats in both directions
-   all the way down the page. */
-html{background-image:var(--rock);background-size:min(828px,160vw) auto}
-/* Lettering cut into the stone. An SVG filter (at the top of <body>) treats every glyph as a
-   recess: the wall nearest the light falls into shadow inside the letter, and the far lip
-   catches a line of light just outside it. */
-.about,.sec,footer{filter:url(#carve)}
-.top h1,.top .lead{filter:url(#carve-deep)}
-.c-shade{flood-color:#000;flood-opacity:var(--shade)}
-.c-lip{flood-color:#fff;flood-opacity:var(--lip)}
+/* My own rock texture, one tile for dark and one for light, repeating in both directions down
+   the whole page. A veil of the page colour sits over it so the stone stays behind the words. */
+html{background-image:linear-gradient(var(--veil),var(--veil)),var(--rock);background-size:auto,min(658px,160vw) auto}
+/* Inscription: stone-cutter's letters, with the faintest cut edge. Nothing more. */
+body{text-shadow:var(--cut)}
 
 /* ---------- the column ---------- */
 .page{position:relative;z-index:2;width:min(100% - 2*var(--pad),var(--measure));margin-inline:auto}
@@ -108,15 +103,15 @@ p,li{text-wrap:pretty}
 .top{padding-top:clamp(4.5rem,16.5vh,9.5rem)}
 h1{
   margin:0 0 clamp(1.1rem,2.4vh,1.5rem) -.04em;
-  font:300 var(--fs-name)/1.15 Unbounded,Onest,sans-serif;
-  letter-spacing:-.02em;color:var(--hi);
+  font:700 var(--fs-name)/1.15 Cinzel,"EB Garamond",Georgia,serif;
+  letter-spacing:.01em;color:var(--hi);
 }
-.lead{font-size:var(--fs-lead);line-height:1.36;letter-spacing:-.012em;color:var(--hi);text-wrap:balance}
+.lead{font-size:var(--fs-lead);font-weight:600;line-height:1.3;letter-spacing:0;color:var(--hi);text-wrap:balance}
 .about{margin-top:clamp(1.4rem,2.8vh,1.9rem)}
 
 .sec{margin-top:clamp(3.75rem,9.5vh,5.75rem)}
 .label{display:flex;flex-wrap:wrap;align-items:baseline;gap:.1rem .8rem;margin-bottom:1.1rem}
-h2{margin:0;font:500 1rem/1.45 Onest,sans-serif;letter-spacing:-.003em;color:var(--hi)}
+h2{margin:0;font:700 1.0625rem/1.45 Cinzel,"EB Garamond",Georgia,serif;letter-spacing:.04em;color:var(--hi)}
 .note{font-size:var(--fs-sm);color:var(--lo)}
 
 /* Now */
@@ -128,9 +123,9 @@ h2{margin:0;font:500 1rem/1.45 Onest,sans-serif;letter-spacing:-.003em;color:var
 /* Since coming to Waterloo */
 .work+.work{margin-top:2.6rem}
 .work header{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 .9rem;margin-bottom:.6rem}
-h3{margin:0;font:500 var(--fs-h3)/1.35 Onest,sans-serif;letter-spacing:-.013em;color:var(--hi)}
+h3{margin:0;font:700 var(--fs-h3)/1.35 "EB Garamond",Georgia,serif;letter-spacing:-.013em;color:var(--hi)}
 .meta{font-size:var(--fs-sm);color:var(--lo)}
-.result{margin-top:.65rem;color:var(--hi)}
+.result{margin-top:.65rem;color:var(--hi);font-weight:600}
 
 /* Before that, in Kashmir: the one real sequence on the page */
 .tl{list-style:none;margin:0;padding:0}
@@ -145,13 +140,13 @@ h3{margin:0;font:500 var(--fs-h3)/1.35 Onest,sans-serif;letter-spacing:-.013em;c
 .tl .gap{display:none}
 /* Contact: the address, then three plainly underlined links */
 .reach{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.2rem 1.9rem;align-items:baseline}
-.reach li:first-child{flex-basis:100%;font-size:var(--fs-lead);letter-spacing:-.012em}
+.reach li:first-child{flex-basis:100%;font-size:var(--fs-lead);font-weight:600}
 .reach a{display:inline-block;padding:.35rem 0;min-width:1.5rem;color:var(--hi);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.3em;text-decoration-color:var(--chinar)}
 .reach a:hover{color:var(--chinar)}
 
 footer{margin-top:clamp(4.5rem,12vh,7.5rem);padding:1.4rem 0 clamp(3rem,8vh,5rem);border-top:1px solid var(--line);font-size:var(--fs-sm);color:var(--lo);
   display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem 2rem}
-.where b{font-weight:500;color:var(--hi)}
+.where b{font-weight:700;color:var(--hi)}
 .clocks{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.3rem 1.6rem;font-variant-numeric:tabular-nums}
 .clocks time{color:var(--hi);margin-left:.45em}
 .clocks .here::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--chinar);margin-right:.55em;vertical-align:.12em}
@@ -167,8 +162,8 @@ footer{margin-top:clamp(4.5rem,12vh,7.5rem);padding:1.4rem 0 clamp(3rem,8vh,5rem
 @media (min-width:72rem){
   .sec{display:grid;grid-template-columns:var(--label) minmax(0,1fr);column-gap:var(--gut);align-items:baseline;margin-left:calc(-1*(var(--label) + var(--gut)))}
   .label{display:block;margin:0;text-align:right}
-  h2{font-size:var(--fs-sm)}
-  .note{display:block;font-size:.875rem;margin-top:.1rem}
+  h2{font-size:1rem}
+  .note{display:block;font-size:1rem;margin-top:.1rem}
 }
 
 @media (max-width:34.99rem){
@@ -189,27 +184,6 @@ footer{margin-top:clamp(4.5rem,12vh,7.5rem);padding:1.4rem 0 clamp(3rem,8vh,5rem
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-
-<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
-  <filter id="carve" x="-3%" y="-1%" width="106%" height="102%" color-interpolation-filters="sRGB">
-    <feOffset in="SourceAlpha" dx=".6" dy=".9" result="moved"/>
-    <feGaussianBlur in="moved" stdDeviation=".3" result="soft"/>
-    <feComposite in="SourceAlpha" in2="soft" operator="out" result="wall"/>
-    <feFlood class="c-shade"/><feComposite in2="wall" operator="in" result="shadow"/>
-    <feComposite in="soft" in2="SourceAlpha" operator="out" result="edge"/>
-    <feFlood class="c-lip"/><feComposite in2="edge" operator="in" result="light"/>
-    <feMerge><feMergeNode in="light"/><feMergeNode in="SourceGraphic"/><feMergeNode in="shadow"/></feMerge>
-  </filter>
-  <filter id="carve-deep" x="-3%" y="-10%" width="106%" height="125%" color-interpolation-filters="sRGB">
-    <feOffset in="SourceAlpha" dx="1.3" dy="1.9" result="moved"/>
-    <feGaussianBlur in="moved" stdDeviation=".5" result="soft"/>
-    <feComposite in="SourceAlpha" in2="soft" operator="out" result="wall"/>
-    <feFlood class="c-shade"/><feComposite in2="wall" operator="in" result="shadow"/>
-    <feComposite in="soft" in2="SourceAlpha" operator="out" result="edge"/>
-    <feFlood class="c-lip"/><feComposite in2="edge" operator="in" result="light"/>
-    <feMerge><feMergeNode in="light"/><feMergeNode in="SourceGraphic"/><feMergeNode in="shadow"/></feMerge>
-  </filter>
-</svg>
 
 <div class="page">
   <header class="top">
