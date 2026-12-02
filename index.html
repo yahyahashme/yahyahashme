@@ -12,7 +12,7 @@
 <meta property="og:url" content="https://yahyahashme.com">
 <link rel="canonical" href="https://yahyahashme.com">
 <meta name="theme-color" content="#050505" media="(prefers-color-scheme: dark)">
-<meta name="theme-color" content="#f3f3f1" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#e4e1da" media="(prefers-color-scheme: light)">
 <meta name="color-scheme" content="dark light">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3ClinearGradient id='l' gradientUnits='userSpaceOnUse' x1='47' y1='15' x2='24' y2='41'%3E%3Cstop offset='0' stop-color='%23fff6ec' stop-opacity='0'/%3E%3Cstop offset='.03' stop-color='%23fff6ec' stop-opacity='.38'/%3E%3Cstop offset='1' stop-color='%23fff6ec' stop-opacity='0'/%3E%3C/linearGradient%3E%3Crect width='64' height='64' rx='15' fill='%23050505'/%3E%3Crect width='64' height='64' rx='15' fill='url(%23l)'/%3E%3Ccircle cx='21' cy='44' r='7' fill='%23E9612F'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -24,13 +24,15 @@
    in it. Everything else is still.
    ---------------------------------------------------------------------- */
 :root{
-  --ink:#030303;                     /* the sheet itself */
+  --ink:#0b0b0b;                     /* the sheet itself */
   --hi:#F4F1EC;                      /* greeting, lead, headings */
   --text:#CFC9C1;                    /* body */
   --lo:#A6A098;                      /* dates, notes, footer */
   --chinar:#EE6C3A;                  /* links and one small dot, nothing else */
   --chinar-soft:rgba(238,108,58,.45);
   --line:rgba(255,243,228,.16);
+  --rock:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1400' height='1400'%3E%3Cfilter id='r' x='0' y='0' width='100%25' height='100%25' color-interpolation-filters='sRGB'%3E%3CfeTurbulence type='turbulence' baseFrequency='.0026 .0038' numOctaves='8' seed='11' stitchTiles='stitch' result='a'/%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' seed='3' stitchTiles='stitch' result='b'/%3E%3CfeComposite in='a' in2='b' operator='arithmetic' k2='1' k3='.05'/%3E%3CfeDiffuseLighting surfaceScale='17' diffuseConstant='1.2' lighting-color='%23262626'%3E%3CfeDistantLight azimuth='225' elevation='36'/%3E%3C/feDiffuseLighting%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23r)'/%3E%3C/svg%3E");
+  --carve:0 -1px 1px rgba(0,0,0,.95),0 1px 0 rgba(255,255,255,.13);
   --fold:#272727;                    /* the brightest a fold of the sheet gets */
   --edge:rgba(255,255,255,.3);       /* the thin line of light on a fold's edge */
   --grain:.09;
@@ -55,12 +57,12 @@
 
 /* Light mode: the same folds in white. Follows the system unless ?tone forces it. */
 @media (prefers-color-scheme:light){:root:not([data-theme=dark]){
-  --ink:#F4F4F2;--hi:#111110;--text:#33322F;--lo:#5C5B57;--chinar:#A9390B;--chinar-soft:rgba(169,57,11,.42);--line:rgba(0,0,0,.16);
-  --fold:#DEDEDB;--edge:rgba(255,255,255,.9);--grain:.05;color-scheme:light;
+  --ink:#E4E1DA;--hi:#141412;--text:#2B2A27;--lo:#4A4945;--chinar:#8E2F08;--chinar-soft:rgba(169,57,11,.42);--line:rgba(0,0,0,.16);
+  --rock:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1400' height='1400'%3E%3Cfilter id='r' x='0' y='0' width='100%25' height='100%25' color-interpolation-filters='sRGB'%3E%3CfeTurbulence type='turbulence' baseFrequency='.0026 .0038' numOctaves='8' seed='11' stitchTiles='stitch' result='a'/%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' seed='3' stitchTiles='stitch' result='b'/%3E%3CfeComposite in='a' in2='b' operator='arithmetic' k2='1' k3='.035'/%3E%3CfeDiffuseLighting surfaceScale='9' diffuseConstant='1.02' lighting-color='%23f4f2ec'%3E%3CfeDistantLight azimuth='225' elevation='66'/%3E%3C/feDiffuseLighting%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23r)'/%3E%3C/svg%3E");--carve:0 1px 0 rgba(255,255,255,.85),0 -1px 1px rgba(0,0,0,.22);--fold:#DEDEDB;--edge:rgba(255,255,255,.9);--grain:.05;color-scheme:light;
 }}
 :root[data-theme=light]{
-  --ink:#F4F4F2;--hi:#111110;--text:#33322F;--lo:#5C5B57;--chinar:#A9390B;--chinar-soft:rgba(169,57,11,.42);--line:rgba(0,0,0,.16);
-  --fold:#DEDEDB;--edge:rgba(255,255,255,.9);--grain:.05;color-scheme:light;
+  --ink:#E4E1DA;--hi:#141412;--text:#2B2A27;--lo:#4A4945;--chinar:#8E2F08;--chinar-soft:rgba(169,57,11,.42);--line:rgba(0,0,0,.16);
+  --rock:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1400' height='1400'%3E%3Cfilter id='r' x='0' y='0' width='100%25' height='100%25' color-interpolation-filters='sRGB'%3E%3CfeTurbulence type='turbulence' baseFrequency='.0026 .0038' numOctaves='8' seed='11' stitchTiles='stitch' result='a'/%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' seed='3' stitchTiles='stitch' result='b'/%3E%3CfeComposite in='a' in2='b' operator='arithmetic' k2='1' k3='.035'/%3E%3CfeDiffuseLighting surfaceScale='9' diffuseConstant='1.02' lighting-color='%23f4f2ec'%3E%3CfeDistantLight azimuth='225' elevation='66'/%3E%3C/feDiffuseLighting%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23r)'/%3E%3C/svg%3E");--carve:0 1px 0 rgba(255,255,255,.85),0 -1px 1px rgba(0,0,0,.22);--fold:#DEDEDB;--edge:rgba(255,255,255,.9);--grain:.05;color-scheme:light;
 }
 :root[data-theme=dark]{color-scheme:dark}
 
@@ -78,18 +80,11 @@ body{
 ::selection{background:var(--chinar);color:var(--ink)}
 
 /* ---------- the surface ---------- */
-/* A few broad folds, each with a soft falloff and one thin line of light on its edge.
-   Drawn as vectors so it is sharp on any screen and can turn white for light mode.
-   It stays in the window while the page slides over it, and drifts by a few pixels
-   with the pointer, with scrolling, or with the tilt of a phone. */
-.sheet{position:fixed;inset:0;z-index:0;overflow:hidden;pointer-events:none;contain:strict}
-.folds{position:absolute;inset:-48px;width:calc(100% + 96px);height:calc(100% + 96px);will-change:transform;
-  transform:translate3d(calc(var(--lx)*-9px),calc(var(--ly)*-9px),0)}
-.folds .f{stop-color:var(--fold)}
-.folds .f0{stop-color:var(--fold);stop-opacity:0}
-.folds .e{stop-color:var(--edge)}
-.folds .e0{stop-color:var(--edge);stop-opacity:0}
-.grain{position:absolute;inset:0;opacity:var(--grain);background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='256' height='256'%3E%3Cfilter id='n' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='1.37' numOctaves='1' seed='4' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .5 0 0 0 0 .5 0 0 0 0 .5 1.7 0 0 0 -.35'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E") 0 0/256px 256px}
+/* Rock, drawn by the browser from noise and one raking light, so it is sharp at any size and
+   tiles without a seam all the way down the page. Dark slate, or pale stone in light mode. */
+html{background-image:var(--rock);background-size:1400px 1400px}
+/* Lettering cut into the stone: a shadow under the upper lip, a little light on the lower one. */
+body{text-shadow:var(--carve)}
 
 /* ---------- the column ---------- */
 .page{position:relative;z-index:2;width:min(100% - 2*var(--pad),var(--measure));margin-inline:auto}
@@ -191,33 +186,6 @@ footer{margin-top:clamp(4.5rem,12vh,7.5rem);padding:1.4rem 0 clamp(3rem,8vh,5rem
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
-<div class="sheet" aria-hidden="true">
-  <svg class="folds" viewBox="0 0 1000 1000" preserveAspectRatio="xMidYMid slice" focusable="false">
-    <defs>
-      <filter id="soft" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="20"/></filter>
-      <filter id="hair" x="-5%" y="-5%" width="110%" height="110%"><feGaussianBlur stdDeviation=".9"/></filter>
-      <linearGradient id="g1" gradientUnits="userSpaceOnUse" x1="400" y1="250" x2="250" y2="-40"><stop offset="0" class="f"/><stop offset="1" class="f0"/></linearGradient>
-      <linearGradient id="g2" gradientUnits="userSpaceOnUse" x1="520" y1="390" x2="590" y2="640"><stop offset="0" class="f"/><stop offset="1" class="f0"/></linearGradient>
-      <linearGradient id="g3" gradientUnits="userSpaceOnUse" x1="520" y1="770" x2="450" y2="560"><stop offset="0" class="f"/><stop offset="1" class="f0"/></linearGradient>
-      <linearGradient id="g4" gradientUnits="userSpaceOnUse" x1="760" y1="850" x2="820" y2="1090"><stop offset="0" class="f"/><stop offset="1" class="f0"/></linearGradient>
-      <linearGradient id="ln"><stop offset="0" class="e0"/><stop offset=".45" class="e"/><stop offset=".75" class="e"/><stop offset="1" class="e0"/></linearGradient>
-    </defs>
-    <g filter="url(#soft)">
-      <path fill="url(#g1)" d="M-100 300C180 320 420 250 560 120C640 40 720-20 820-60L-100-60Z"/>
-      <path fill="url(#g2)" d="M-100 600C200 610 400 520 560 400C720 280 900 200 1100 190L1100 470C860 480 700 560 540 660C360 770 160 800-100 790Z"/>
-      <path fill="url(#g3)" d="M-100 980C220 960 420 860 580 760C760 650 920 610 1100 620L1100 440C900 450 740 520 560 640C380 750 180 790-100 780Z"/>
-      <path fill="url(#g4)" d="M260 1100C420 960 560 880 720 860C860 840 980 850 1100 880L1100 1100Z"/>
-    </g>
-    <g fill="none" stroke="url(#ln)" stroke-width="1.6" stroke-linecap="round" filter="url(#hair)">
-      <path d="M-100 300C180 320 420 250 560 120C640 40 720-20 820-60" opacity=".6"/>
-      <path d="M-100 600C200 610 400 520 560 400C720 280 900 200 1100 190"/>
-      <path d="M-100 980C220 960 420 860 580 760C760 650 920 610 1100 620" opacity=".8"/>
-      <path d="M260 1100C420 960 560 880 720 860C860 840 980 850 1100 880" opacity=".5"/>
-    </g>
-  </svg>
-  <div class="grain"></div>
-</div>
-
 <div class="page">
   <header class="top">
     <h1>Hi, I&rsquo;m Yahya.</h1>
@@ -236,7 +204,7 @@ footer{margin-top:clamp(4.5rem,12vh,7.5rem);padding:1.4rem 0 clamp(3rem,8vh,5rem
         <li>Finishing my first term at Waterloo.</li>
         <li>Building <a href="https://thekashmirtimeline.com">The Kashmir Timeline</a>, a walkable 3D museum of Kashmir&rsquo;s history.</li>
         <li>Started training calisthenics and injured my shoulders. Now figuring out how to get back, and sharing the story on <a href="https://kashmiristhenics.com">Kashmiristhenics</a>.</li>
-        <li>Did my first hackathon recently and found I really enjoy them. I&rsquo;ll be doing a lot more in the coming months.</li>
+        <li>Did my first hackathon recently and really enjoyed it. I&rsquo;ll be doing a lot more in the coming months.</li>
       </ul>
     </section>
 
@@ -249,7 +217,7 @@ footer{margin-top:clamp(4.5rem,12vh,7.5rem);padding:1.4rem 0 clamp(3rem,8vh,5rem
             <p class="meta">November 2026, team of four</p>
           </header>
           <p>Neighbourhood shops in El&nbsp;Salvador still pay their distributors mostly in cash, and short-term credit is hard for them to get. I grew up somewhere money still mostly moves in cash, so the problem felt familiar. Relay lets a shop pay in digital dollars on Stellar, or take 7-day credit from a pool of lenders, with a limit that grows every time it repays on time. I wrote the Rust smart contract that handles the lending and the app around it: payments, sign-in, fraud checks and deployment.</p>
-          <p class="result">Top 5 of 60+ teams at the Velocity x Stellar challenge.</p>
+          <p class="result">Finished top 5 of 60+ teams at the Velocity x Stellar challenge.</p>
         </article>
         <article class="work">
           <header>
@@ -269,8 +237,8 @@ footer{margin-top:clamp(4.5rem,12vh,7.5rem);padding:1.4rem 0 clamp(3rem,8vh,5rem
           <li><time datetime="2015">2015</time><span>Moved from Saudi Arabia to Kashmir.</span></li>
           <li><time datetime="2021">2021</time><span>Joined Foundation World School, the only A&nbsp;Level school there.</span></li>
           <li><time datetime="2023">2023</time><span>Rebuilt the timetable for the entire high school. First drafts in October, a trial the next April, then adopted in full.</span></li>
-          <li><span class="gap" aria-hidden="true"></span><span>Started the Future Pioneers Forum with two friends. We went on to start the school&rsquo;s first five clubs and events like Model UNs. When I led the maths club, I also ran tutoring sessions.</span></li>
-          <li><time datetime="2025">2025</time><span>Student Council President. Led the council, enforced school policy better, ran school-wide events better, started a staff charity collection and the sports council, and captained the varsity basketball team.</span></li>
+          <li><time datetime="2024-10">2024</time><span>Started the Future Pioneers Forum in October with two friends. We went on to start the school&rsquo;s first five clubs and events like Model UNs. When I led the maths club, I also ran tutoring sessions.</span></li>
+          <li><time datetime="2025">2025</time><span>Student Council President. Led the council, enforced school policy better, ran school-wide events better, started the sports council, and captained the varsity basketball team. Also started a school charity: a donation box in every classroom, collected on Fridays for the security guards, janitors, bus drivers and conductors who needed it.</span></li>
           <li><time datetime="2026">2026</time><span>Finished school in March. Started at Waterloo in September.</span></li>
         </ol>
       </div>
@@ -333,134 +301,6 @@ var HERE = { city: 'Waterloo', timeZone: 'America/Toronto' };
 })();
 </script>
 
-<script>
-(function () {
-  'use strict';
 
-  /* --------------------------------------------------------------------
-     These tune the drift of the folds behind the text. All of the words are
-     plain HTML above, so edit them there.
-     -------------------------------------------------------------------- */
-  var CONFIG = {
-    pointer: 1,       // how far the light follows the pointer. 0 turns it off, 1 is the designed amount
-    scroll: 1,        // how far the light slides along its edge over the length of the page. 0 turns it off
-    sway: 1,          // how much the light is carried along while the page is moving, before it settles back. 0 turns it off
-    tiltDegrees: 16,  // degrees of phone tilt that carry the light to its full reach
-    glide: 0.05       // easing per frame at 60 fps. Lower is slower and heavier
-  };
-
-  var surface = document.querySelector('.sheet');
-  if (!surface || !window.requestAnimationFrame) return;
-
-  var calm = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : { matches: false };
-  var point = { x: 0, y: 0 };   // pointer or tilt, each -1..1
-  var travel = 0;               // scroll progress, 0..1
-  var push = 0;                 // what recent scrolling has added, fading back to 0
-  var now = { x: 0, y: 0 };     // where the light is
-  var goal = { x: 0, y: 0 };    // where it is heading
-  var raf = 0, last = 0, lastY = 0;
-
-  function clamp(v, a, b) { return v < a ? a : v > b ? b : v; }
-
-  function paint() {
-    surface.style.setProperty('--lx', now.x.toFixed(4));
-    surface.style.setProperty('--ly', now.y.toFixed(4));
-  }
-
-  function aim() {
-    // Scrolling slides the light down along its own edge, so the edge never swings across the column.
-    goal.x = point.x * CONFIG.pointer + travel * 2.6 * CONFIG.scroll - push * 0.3;
-    goal.y = point.y * CONFIG.pointer + travel * 3.1 * CONFIG.scroll - push;
-  }
-
-  function frame(t) {
-    var dt = last ? Math.min(t - last, 64) : 16.7;
-    last = t;
-    if (push) {
-      push *= Math.pow(0.9, dt / 16.7);
-      if (Math.abs(push) < 0.002) push = 0;
-      aim();
-    }
-    var k = 1 - Math.pow(1 - CONFIG.glide, dt / 16.7);
-    var dx = goal.x - now.x, dy = goal.y - now.y;
-    if (!push && Math.abs(dx) < 0.0006 && Math.abs(dy) < 0.0006) {
-      now.x = goal.x; now.y = goal.y; paint(); raf = 0; last = 0;
-      return;
-    }
-    now.x += dx * k; now.y += dy * k;
-    paint();
-    raf = requestAnimationFrame(frame);
-  }
-
-  function move() {
-    if (calm.matches) return;
-    aim();
-    if (!raf) raf = requestAnimationFrame(frame);
-  }
-
-  function readScroll() {
-    var room = document.documentElement.scrollHeight - window.innerHeight;
-    travel = room > 0 ? clamp(window.scrollY / room, 0, 1) : 0;
-  }
-
-  // Pointer: mouse and pen only. A finger on glass is already scrolling.
-  window.addEventListener('pointermove', function (e) {
-    if (e.pointerType === 'touch') return;
-    point.x = clamp(e.clientX / window.innerWidth * 2 - 1, -1, 1);
-    point.y = clamp(e.clientY / window.innerHeight * 2 - 1, -1, 1);
-    move();
-  }, { passive: true });
-
-  var scrolled = false, born = Date.now();
-  window.addEventListener('scroll', function () {
-    var y = window.scrollY, d = y - lastY, jump = Math.abs(d) > window.innerHeight;
-    lastY = y;
-    readScroll();
-    if (!scrolled && jump && Date.now() - born < 2500 && !calm.matches) {
-      // The browser putting a reloaded page back where it was is not the reader scrolling: no arrival animation.
-      scrolled = true;
-      aim(); now.x = goal.x; now.y = goal.y; paint();
-      return;
-    }
-    scrolled = true;
-    if (!jump) push = clamp(push + d * 0.0024 * CONFIG.sway, -1.5, 1.5);
-    move();
-  }, { passive: true });
-  window.addEventListener('resize', function () { readScroll(); move(); }, { passive: true });
-
-  // Phone tilt, only where the browser offers it without asking. iOS needs a
-  // permission prompt, so there we never ask and the light simply follows scroll.
-  var DOE = window.DeviceOrientationEvent;
-  if (DOE && typeof DOE.requestPermission !== 'function') {
-    var rest = null;
-    window.addEventListener('deviceorientation', function (e) {
-      if (e.gamma === null || e.beta === null) return;
-      if (!rest) rest = { g: e.gamma, b: e.beta };
-      // Let "level" follow the way the phone is being held, slowly.
-      rest.g += (e.gamma - rest.g) * 0.004;
-      rest.b += (e.beta - rest.b) * 0.004;
-      point.x = clamp((e.gamma - rest.g) / CONFIG.tiltDegrees, -1, 1);
-      point.y = clamp((e.beta - rest.b) / CONFIG.tiltDegrees, -1, 1);
-      move();
-    }, { passive: true });
-  }
-
-  // Reduced motion: the sheen stays, at rest. If the setting changes while the page is open, follow it.
-  function settle() {
-    if (raf) cancelAnimationFrame(raf);
-    raf = 0; last = 0; push = 0; lastY = window.scrollY;
-    if (calm.matches) {
-      now.x = now.y = goal.x = goal.y = 0;
-    } else {
-      readScroll(); aim();
-      now.x = goal.x; now.y = goal.y;   // no arrival animation: start where the page already is
-    }
-    paint();
-  }
-  if (calm.addEventListener) calm.addEventListener('change', settle);
-  else if (calm.addListener) calm.addListener(settle);
-  settle();
-})();
-</script>
 </body>
 </html>
