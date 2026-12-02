@@ -12,7 +12,7 @@
 <meta property="og:url" content="https://yahyahashme.com">
 <link rel="canonical" href="https://yahyahashme.com">
 <meta name="theme-color" content="#050505" media="(prefers-color-scheme: dark)">
-<meta name="theme-color" content="#e4e1da" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#b3b1ab" media="(prefers-color-scheme: light)">
 <meta name="color-scheme" content="dark light">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3ClinearGradient id='l' gradientUnits='userSpaceOnUse' x1='47' y1='15' x2='24' y2='41'%3E%3Cstop offset='0' stop-color='%23fff6ec' stop-opacity='0'/%3E%3Cstop offset='.03' stop-color='%23fff6ec' stop-opacity='.38'/%3E%3Cstop offset='1' stop-color='%23fff6ec' stop-opacity='0'/%3E%3C/linearGradient%3E%3Crect width='64' height='64' rx='15' fill='%23050505'/%3E%3Crect width='64' height='64' rx='15' fill='url(%23l)'/%3E%3Ccircle cx='21' cy='44' r='7' fill='%23E9612F'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -24,15 +24,15 @@
    in it. Everything else is still.
    ---------------------------------------------------------------------- */
 :root{
-  --ink:#0b0b0b;                     /* the sheet itself */
-  --hi:#F4F1EC;                      /* greeting, lead, headings */
-  --text:#CFC9C1;                    /* body */
-  --lo:#A6A098;                      /* dates, notes, footer */
-  --chinar:#EE6C3A;                  /* links and one small dot, nothing else */
+  --ink:#181818;                     /* the sheet itself */
+  --hi:#FBF9F5;                      /* greeting, lead, headings */
+  --text:#E6E1DA;                    /* body */
+  --lo:#C2BCB4;                      /* dates, notes, footer */
+  --chinar:#FF8350;                  /* links and one small dot, nothing else */
   --chinar-soft:rgba(238,108,58,.45);
   --line:rgba(255,243,228,.16);
-  --rock:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1400' height='1400'%3E%3Cfilter id='r' x='0' y='0' width='100%25' height='100%25' color-interpolation-filters='sRGB'%3E%3CfeTurbulence type='turbulence' baseFrequency='.0026 .0038' numOctaves='8' seed='11' stitchTiles='stitch' result='a'/%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' seed='3' stitchTiles='stitch' result='b'/%3E%3CfeComposite in='a' in2='b' operator='arithmetic' k2='1' k3='.05'/%3E%3CfeDiffuseLighting surfaceScale='17' diffuseConstant='1.2' lighting-color='%23262626'%3E%3CfeDistantLight azimuth='225' elevation='36'/%3E%3C/feDiffuseLighting%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23r)'/%3E%3C/svg%3E");
-  --carve:0 -1px 1px rgba(0,0,0,.95),0 1px 0 rgba(255,255,255,.13);
+  --rock:url("assets/rock-dark.webp");
+  --shade:.62;--lip:.26;
   --fold:#272727;                    /* the brightest a fold of the sheet gets */
   --edge:rgba(255,255,255,.3);       /* the thin line of light on a fold's edge */
   --grain:.09;
@@ -57,12 +57,12 @@
 
 /* Light mode: the same folds in white. Follows the system unless ?tone forces it. */
 @media (prefers-color-scheme:light){:root:not([data-theme=dark]){
-  --ink:#E4E1DA;--hi:#141412;--text:#2B2A27;--lo:#4A4945;--chinar:#8E2F08;--chinar-soft:rgba(169,57,11,.42);--line:rgba(0,0,0,.16);
-  --rock:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1400' height='1400'%3E%3Cfilter id='r' x='0' y='0' width='100%25' height='100%25' color-interpolation-filters='sRGB'%3E%3CfeTurbulence type='turbulence' baseFrequency='.0026 .0038' numOctaves='8' seed='11' stitchTiles='stitch' result='a'/%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' seed='3' stitchTiles='stitch' result='b'/%3E%3CfeComposite in='a' in2='b' operator='arithmetic' k2='1' k3='.035'/%3E%3CfeDiffuseLighting surfaceScale='9' diffuseConstant='1.02' lighting-color='%23f4f2ec'%3E%3CfeDistantLight azimuth='225' elevation='66'/%3E%3C/feDiffuseLighting%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23r)'/%3E%3C/svg%3E");--carve:0 1px 0 rgba(255,255,255,.85),0 -1px 1px rgba(0,0,0,.22);--fold:#DEDEDB;--edge:rgba(255,255,255,.9);--grain:.05;color-scheme:light;
+  --ink:#B3B1AB;--hi:#0A0A09;--text:#161614;--lo:#2A2927;--chinar:#6A2104;--chinar-soft:rgba(106,33,4,.6);--line:rgba(0,0,0,.16);
+  --rock:url("assets/rock-light.webp");--shade:.6;--lip:.85;--fold:#DEDEDB;--edge:rgba(255,255,255,.9);--grain:.05;color-scheme:light;
 }}
 :root[data-theme=light]{
-  --ink:#E4E1DA;--hi:#141412;--text:#2B2A27;--lo:#4A4945;--chinar:#8E2F08;--chinar-soft:rgba(169,57,11,.42);--line:rgba(0,0,0,.16);
-  --rock:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1400' height='1400'%3E%3Cfilter id='r' x='0' y='0' width='100%25' height='100%25' color-interpolation-filters='sRGB'%3E%3CfeTurbulence type='turbulence' baseFrequency='.0026 .0038' numOctaves='8' seed='11' stitchTiles='stitch' result='a'/%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' seed='3' stitchTiles='stitch' result='b'/%3E%3CfeComposite in='a' in2='b' operator='arithmetic' k2='1' k3='.035'/%3E%3CfeDiffuseLighting surfaceScale='9' diffuseConstant='1.02' lighting-color='%23f4f2ec'%3E%3CfeDistantLight azimuth='225' elevation='66'/%3E%3C/feDiffuseLighting%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23r)'/%3E%3C/svg%3E");--carve:0 1px 0 rgba(255,255,255,.85),0 -1px 1px rgba(0,0,0,.22);--fold:#DEDEDB;--edge:rgba(255,255,255,.9);--grain:.05;color-scheme:light;
+  --ink:#B3B1AB;--hi:#0A0A09;--text:#161614;--lo:#2A2927;--chinar:#6A2104;--chinar-soft:rgba(106,33,4,.6);--line:rgba(0,0,0,.16);
+  --rock:url("assets/rock-light.webp");--shade:.6;--lip:.85;--fold:#DEDEDB;--edge:rgba(255,255,255,.9);--grain:.05;color-scheme:light;
 }
 :root[data-theme=dark]{color-scheme:dark}
 
@@ -80,11 +80,16 @@ body{
 ::selection{background:var(--chinar);color:var(--ink)}
 
 /* ---------- the surface ---------- */
-/* Rock, drawn by the browser from noise and one raking light, so it is sharp at any size and
-   tiles without a seam all the way down the page. Dark slate, or pale stone in light mode. */
-html{background-image:var(--rock);background-size:1400px 1400px}
-/* Lettering cut into the stone: a shadow under the upper lip, a little light on the lower one. */
-body{text-shadow:var(--carve)}
+/* My own rock texture, one tile for dark and one for light. It repeats in both directions
+   all the way down the page. */
+html{background-image:var(--rock);background-size:min(828px,160vw) auto}
+/* Lettering cut into the stone. An SVG filter (at the top of <body>) treats every glyph as a
+   recess: the wall nearest the light falls into shadow inside the letter, and the far lip
+   catches a line of light just outside it. */
+.about,.sec,footer{filter:url(#carve)}
+.top h1,.top .lead{filter:url(#carve-deep)}
+.c-shade{flood-color:#000;flood-opacity:var(--shade)}
+.c-lip{flood-color:#fff;flood-opacity:var(--lip)}
 
 /* ---------- the column ---------- */
 .page{position:relative;z-index:2;width:min(100% - 2*var(--pad),var(--measure));margin-inline:auto}
@@ -138,11 +143,10 @@ h3{margin:0;font:500 var(--fs-h3)/1.35 Onest,sans-serif;letter-spacing:-.013em;c
 .tl li:last-child::before{border-color:var(--chinar);background:var(--chinar)}
 .tl time{display:block;font-size:var(--fs-sm);line-height:var(--lh);color:var(--lo)}
 .tl .gap{display:none}
-/* Contact: one row per way of reaching me */
-.reach{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:.15rem 1.5rem;align-items:baseline}
-.reach dt{color:var(--lo);font-size:var(--fs-sm)}
-.reach dd{margin:0}
-.reach a{display:inline-block;padding:.3rem 0;color:var(--hi);text-decoration-color:var(--chinar)}
+/* Contact: the address, then three plainly underlined links */
+.reach{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.2rem 1.9rem;align-items:baseline}
+.reach li:first-child{flex-basis:100%;font-size:var(--fs-lead);letter-spacing:-.012em}
+.reach a{display:inline-block;padding:.35rem 0;min-width:1.5rem;color:var(--hi);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.3em;text-decoration-color:var(--chinar)}
 .reach a:hover{color:var(--chinar)}
 
 footer{margin-top:clamp(4.5rem,12vh,7.5rem);padding:1.4rem 0 clamp(3rem,8vh,5rem);border-top:1px solid var(--line);font-size:var(--fs-sm);color:var(--lo);
@@ -185,6 +189,27 @@ footer{margin-top:clamp(4.5rem,12vh,7.5rem);padding:1.4rem 0 clamp(3rem,8vh,5rem
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <filter id="carve" x="-3%" y="-1%" width="106%" height="102%" color-interpolation-filters="sRGB">
+    <feOffset in="SourceAlpha" dx=".6" dy=".9" result="moved"/>
+    <feGaussianBlur in="moved" stdDeviation=".3" result="soft"/>
+    <feComposite in="SourceAlpha" in2="soft" operator="out" result="wall"/>
+    <feFlood class="c-shade"/><feComposite in2="wall" operator="in" result="shadow"/>
+    <feComposite in="soft" in2="SourceAlpha" operator="out" result="edge"/>
+    <feFlood class="c-lip"/><feComposite in2="edge" operator="in" result="light"/>
+    <feMerge><feMergeNode in="light"/><feMergeNode in="SourceGraphic"/><feMergeNode in="shadow"/></feMerge>
+  </filter>
+  <filter id="carve-deep" x="-3%" y="-10%" width="106%" height="125%" color-interpolation-filters="sRGB">
+    <feOffset in="SourceAlpha" dx="1.3" dy="1.9" result="moved"/>
+    <feGaussianBlur in="moved" stdDeviation=".5" result="soft"/>
+    <feComposite in="SourceAlpha" in2="soft" operator="out" result="wall"/>
+    <feFlood class="c-shade"/><feComposite in2="wall" operator="in" result="shadow"/>
+    <feComposite in="soft" in2="SourceAlpha" operator="out" result="edge"/>
+    <feFlood class="c-lip"/><feComposite in2="edge" operator="in" result="light"/>
+    <feMerge><feMergeNode in="light"/><feMergeNode in="SourceGraphic"/><feMergeNode in="shadow"/></feMerge>
+  </filter>
+</svg>
 
 <div class="page">
   <header class="top">
@@ -246,12 +271,12 @@ footer{margin-top:clamp(4.5rem,12vh,7.5rem);padding:1.4rem 0 clamp(3rem,8vh,5rem
 
     <section class="sec" aria-labelledby="h-contact">
       <div class="label"><h2 id="h-contact">Contact</h2></div>
-      <dl class="reach">
-        <dt>Email</dt><dd><a href="mailto:hello@yahyahashme.com">hello@yahyahashme.com</a></dd>
-        <dt>GitHub</dt><dd><a href="https://github.com/yahyahashme">github.com/yahyahashme</a></dd>
-        <dt>LinkedIn</dt><dd><a href="https://linkedin.com/in/yahyahashme">linkedin.com/in/yahyahashme</a></dd>
-        <dt>X</dt><dd><a href="https://x.com/yahyahashme">x.com/yahyahashme</a></dd>
-      </dl>
+      <ul class="reach">
+        <li><a href="mailto:hello@yahyahashme.com">hello@yahyahashme.com</a></li>
+        <li><a href="https://github.com/yahyahashme">GitHub</a></li>
+        <li><a href="https://linkedin.com/in/yahyahashme">LinkedIn</a></li>
+        <li><a href="https://x.com/yahyahashme">X</a></li>
+      </ul>
     </section>
   </main>
 
